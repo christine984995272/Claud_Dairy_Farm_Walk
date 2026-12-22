@@ -1,70 +1,70 @@
-instrument,start_date,basis
-I1,2026-06-04,Base reading date
-I2,2026-06-04,Base reading date
-I3,2026-06-27,Base reading date
-I4,2026-06-27,Base reading date
-I5,2026-07-04,Base reading date
-I6,2026-07-08,Base reading date
-I7,2026-07-16,Base reading date
-I8,2026-07-18,Base reading date
-P01 dE,2026-07-20,Initial reading
-P01 dN,2026-07-20,Initial reading
-P01 dRL,2026-07-20,Initial reading
-P02 dE,2026-07-20,Initial reading
-P02 dN,2026-07-20,Initial reading
-P02 dRL,2026-07-20,Initial reading
-W1,2026-06-04,First water level reading
-W2,2026-06-04,First water level reading
-W3,2026-06-27,First water level reading
-W4,2026-06-27,First water level reading
-W5,2026-07-04,First water level reading
-W6,2026-07-08,First water level reading
-W7,2026-07-16,First water level reading
-W8,2026-07-18,First water level reading
-GSM1,2025-12-23,Initial reading
-GSM2,2025-12-23,Initial reading
-GSM3,2025-12-23,Initial reading
-GSM4,2025-12-23,Initial reading
-GSM5,2025-12-23,Initial reading
-GSM6,2025-12-23,Initial reading
-GSM7,2025-12-23,Initial reading
-GSM8,2025-12-23,Initial reading
-GSM9,2025-12-23,Initial reading
-GSM10,2025-12-23,Initial reading
-GSM11,2025-12-23,Initial reading
-GSM12,2025-12-23,Initial reading
-GSM13,2025-12-23,Initial reading
-GSM14,2025-12-23,Initial reading
-GSM15,2025-12-23,Initial reading
-GSM16,2025-12-23,Initial reading
-GSM17,2025-12-23,Initial reading
-GSM18,2025-12-23,Initial reading
-GSM19,2025-12-23,Initial reading
-GSM20,2025-12-23,Initial reading
-GSM21,2025-12-23,Initial reading
-GSM22,2025-12-23,Initial reading
-GSM23,2025-12-23,Initial reading
-GSM24,2025-12-23,Initial reading
-GSM25,2025-12-23,Initial reading
-GSM26,2025-12-23,Initial reading
-GSM27,2025-12-23,Initial reading
-GSM28,2025-12-23,Initial reading
-GSM29,2025-12-23,Initial reading
-GSM30,2026-03-19,Initial reading
-GSM31,2026-03-19,Initial reading
-GSM32,2026-03-19,Initial reading
-GSM33A,2026-07-14,"Replaced GSM33, which started on 19 Mar 2026"
-GSM34,2026-07-14,Initial reading
-GSM35,2026-07-14,Initial reading
-GSM36,2026-07-14,Initial reading
-GSM37,2026-07-14,Initial reading
-GSM38,2026-07-14,Initial reading
-BSM1,2026-05-23,Initial reading
-BSM2,2026-05-23,Initial reading
-BSM3,2026-05-23,Initial reading
-BSM4,2026-05-23,Initial reading
-TP1,2026-05-23,Initial reading
-TP2,2026-05-23,Initial reading
-TP3,2026-05-23,Initial reading
-TP4,2026-05-23,Initial reading
-V2,2026-05-19,"Earliest reading found, may have started earlier"
+instrument,start_date,end_date,basis
+I1,2026-06-04,2026-12-19,Base reading date
+I2,2026-06-04,,Base reading date
+I3,2026-06-27,,Base reading date
+I4,2026-06-27,,Base reading date
+I5,2026-07-04,,Base reading date
+I6,2026-07-08,,Base reading date
+I7,2026-07-16,,Base reading date
+I8,2026-07-18,,Base reading date
+P01 dE,2026-07-20,2026-12-19,Initial reading
+P01 dN,2026-07-20,2026-12-19,Initial reading
+P01 dRL,2026-07-20,2026-12-19,Initial reading
+P02 dE,2026-07-20,,Initial reading
+P02 dN,2026-07-20,,Initial reading
+P02 dRL,2026-07-20,,Initial reading
+W1,2026-06-04,2026-12-19,First water level reading
+W2,2026-06-04,,First water level reading
+W3,2026-06-27,,First water level reading
+W4,2026-06-27,,First water level reading
+W5,2026-07-04,,First water level reading
+W6,2026-07-08,,First water level reading
+W7,2026-07-16,,First water level reading
+W8,2026-07-18,,First water level reading
+GSM1,2025-12-23,,Initial reading
+GSM2,2025-12-23,,Initial reading
+GSM3,2025-12-23,,Initial reading
+GSM4,2025-12-23,,Initial reading
+GSM5,2025-12-23,,Initial reading
+GSM6,2025-12-23,,Initial reading
+GSM7,2025-12-23,,Initial reading
+GSM8,2025-12-23,,Initial reading
+GSM9,2025-12-23,,Initial reading
+GSM10,2025-12-23,,Initial reading
+GSM11,2025-12-23,,Initial reading
+GSM12,2025-12-23,,Initial reading
+GSM13,2025-12-23,,Initial reading
+GSM14,2025-12-23,,Initial reading
+GSM15,2025-12-23,,Initial reading
+GSM16,2025-12-23,,Initial reading
+GSM17,2025-12-23,,Initial reading
+GSM18,2025-12-23,,Initial reading
+GSM19,2025-12-23,,Initial reading
+GSM20,2025-12-23,,Initial reading
+GSM21,2025-12-23,,Initial reading
+GSM22,2025-12-23,,Initial reading
+GSM23,2025-12-23,,Initial reading
+GSM24,2025-12-23,,Initial reading
+GSM25,2025-12-23,,Initial reading
+GSM26,2025-12-23,,Initial reading
+GSM27,2025-12-23,,Initial reading
+GSM28,2025-12-23,,Initial reading
+GSM29,2025-12-23,,Initial reading
+GSM30,2026-03-19,,Initial reading
+GSM31,2026-03-19,,Initial reading
+GSM32,2026-03-19,,Initial reading
+GSM33A,2026-07-14,,"Replaced GSM33, which started on 19 Mar 2026"
+GSM34,2026-07-14,,Initial reading
+GSM35,2026-07-14,,Initial reading
+GSM36,2026-07-14,,Initial reading
+GSM37,2026-07-14,,Initial reading
+GSM38,2026-07-14,,Initial reading
+BSM1,2026-05-23,,Initial reading
+BSM2,2026-05-23,,Initial reading
+BSM3,2026-05-23,,Initial reading
+BSM4,2026-05-23,,Initial reading
+TP1,2026-05-23,,Initial reading
+TP2,2026-05-23,,Initial reading
+TP3,2026-05-23,,Initial reading
+TP4,2026-05-23,,Initial reading
+V2,2026-05-19,,"Earliest reading found, may have started earlier"
