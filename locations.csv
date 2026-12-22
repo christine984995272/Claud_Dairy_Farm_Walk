@@ -1,0 +1,61 @@
+instrument,x_pct,y_pct,side,location
+GSM1,27.67,76.18,"South side, along Dairy Farm Walk","South-west corner, Type 3 excavation"
+GSM2,33.48,76.18,"South side, along Dairy Farm Walk","Type 3 excavation, below Block 6"
+GSM3,40.48,76.1,"South side, along Dairy Farm Walk","Boundary of Type 4a and Type 4 excavation, beside W6"
+GSM4,48.47,76.07,"South side, along Dairy Farm Walk","Type 4 excavation, below Block 7"
+GSM5,55.62,76.07,"South side, along Dairy Farm Walk",Type 5a excavation
+GSM6,63.88,76.02,"South side, along Dairy Farm Walk","Type 5 excavation, beside W5"
+GSM7,70.4,76.1,"South side, along Dairy Farm Walk","Type 6 excavation, near the south-east corner"
+GSM8,77.84,76.05,"East side, along Petir Road","South-east corner, junction with Dairy Farm Walk"
+GSM9,77.53,71.53,"East side, along Petir Road","Type 6 excavation, just north of the corner"
+GSM10,76.85,67.93,"East side, along Petir Road","Type 1A excavation, beside I4"
+GSM11,76.16,61.66,"East side, along Petir Road","Type 1A excavation, north of W4"
+GSM12,76.49,56.92,"East side, along Petir Road","Type 1A excavation, north end"
+GSM13,77.55,52.64,"East side, along Petir Road","Type 1 excavation, beside I3"
+GSM14,77.22,46.41,"East side, along Petir Road","Type 1 excavation, between I2 and I3"
+GSM15,76.92,41.15,"East side, along Petir Road","Type 1 excavation, beside I2"
+GSM16,76.66,36.24,"East side, along Petir Road","Type 1 excavation, beside W2"
+GSM17,75.71,31.05,"East side, along Petir Road","Type 1 excavation, beside I1"
+GSM18,74.81,25.26,"East side, along Petir Road","By Block 3, beside W1"
+GSM19,73.91,20.8,"East side, along Petir Road","By Block 3, north of W1"
+GSM20,73.14,16.12,"East side, along Petir Road",Near the north-east corner
+GSM21,69.08,12.73,"North side, along Chestnut Close",North-east corner
+GSM22,64.96,11.39,"North side, along Chestnut Close",Between gridlines N and P
+GSM23,58.91,11.39,"North side, along Chestnut Close",Between gridlines M and N
+GSM24,52.27,11.39,"North side, along Chestnut Close",Between gridlines K and L
+GSM25,45.25,11.48,"North side, along Chestnut Close",Between gridlines H and J
+GSM26,38.23,11.53,"North side, along Chestnut Close",Between gridlines F and G
+GSM27,31.15,11.76,"North side, along Chestnut Close",Between gridlines C and D
+GSM28,24.2,11.9,"North side, along Chestnut Close",Between gridlines A and B
+GSM29,17.37,12.5,West side,North-west corner
+GSM30,17.37,16.44,West side,Near gridline 1
+GSM31,17.37,20.99,West side,"Near gridline 3, by Block 1"
+GSM32,17.37,25.72,West side,"Near gridline 5, by Block 1"
+GSM33A,13.39,72.12,West side,"Outer line, near gridline 22, level with W7"
+GSM34,13.42,68.3,West side,"Outer line, between gridlines 20 and 21"
+GSM35,13.31,64.21,West side,"Outer line, near gridline 19, Type 7 excavation"
+GSM36,13.33,55.62,West side,"Outer line, near gridline 16, Type 8 excavation"
+GSM37,13.28,51.81,West side,"Outer line, between gridlines 14 and 15, Type 8 excavation"
+GSM38,13.17,48.51,West side,"Outer line, near gridline 13, Type 8 excavation"
+I1,75.13,28.55,"East side, along Petir Road","By Block 3, between W1 and GSM17. Stopped"
+I2,76.82,39.53,"East side, along Petir Road","Type 1 excavation, between W2 and GSM15"
+I3,77.76,51.07,"East side, along Petir Road","Type 1 excavation, between W3 and GSM13"
+I4,76.61,66.27,"East side, along Petir Road","Type 1A excavation, between W4 and GSM10"
+I5,60.17,75.96,"South side, along Dairy Farm Walk","Type 5 excavation, between GSM5 and W5"
+I6,36.65,76.1,"South side, along Dairy Farm Walk","Boundary of Type 3 and Type 4a excavation, by Block 6, between GSM2 and W6"
+I7,24.99,70.4,West side,"Near the south-west corner, Type 3 excavation, by Block 6"
+I8,18.06,52.25,West side,"Type 8 excavation, by Block 4"
+W1,74.94,26.93,"East side, along Petir Road","By Block 3, between GSM18 and I1. Stopped"
+W2,76.71,37.86,"East side, along Petir Road","Type 1 excavation, between GSM16 and I2"
+W3,77.65,49.44,"East side, along Petir Road","Type 1 excavation, beside I3"
+W4,76.47,64.63,"East side, along Petir Road","Type 1A excavation, beside I4"
+W5,62.04,75.91,"South side, along Dairy Farm Walk","Type 5 excavation, between I5 and GSM6"
+W6,38.6,76.1,"South side, along Dairy Farm Walk","Type 4a excavation, between I6 and GSM3"
+W7,25.07,71.96,West side,"Near the south-west corner, beside I7"
+W8,18.06,53.98,West side,"Type 8 excavation, beside I8"
+P01,73.79,75.22,"South side, along Dairy Farm Walk","South-east corner of the excavation, Type 6 excavation. Stopped"
+P02,18.87,60.81,West side,Type 7 excavation
+BSM1 and TP1,30.0,90.78,"Across Dairy Farm Walk, south of the site","Building 8, west end"
+BSM2 and TP2,56.92,90.78,"Across Dairy Farm Walk, south of the site","Building 8, east end"
+BSM3 and TP3,62.73,90.97,"Across Dairy Farm Walk, south of the site","Building 10, west end"
+BSM4 and TP4,72.63,90.12,"Across Dairy Farm Walk, south of the site","Building 10, east part"

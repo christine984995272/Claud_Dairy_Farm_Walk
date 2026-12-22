@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dairy Farm Walk instrumentation readings</title>
+<meta name="claude:search" content="Instrumentation monitoring page for the Dairy Farm Walk construction site: trend charts, a clickable instrument location map and a table of latest readings against alert and work suspension levels. Checked every evening for new monitoring reports.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--color-fg:light-dark(#1a1a1a,#efefef);--color-fg-muted:light-dark(#5e5e5e,#a8a8a8);--color-bg:light-dark(#fff,#161616);--color-panel:light-dark(#fff,#1f1f1f);--color-border-line:light-dark(#dedede,#383838);--color-bad:light-dark(#c22b2c,#f07a7a);--color-warn:light-dark(#a8530a,#f2a65a);--cds-chart-grid:light-dark(#ececec,#2e2e2e);--cds-chart-axis:light-dark(#bdbdbd,#555);--cds-chart-reference:light-dark(#666,#aaa);--cds-text-secondary:light-dark(#5e5e5e,#a8a8a8);--cds-surface-popover:light-dark(#fff,#2a2a2a);--cds-border:light-dark(#ccc,#444);--cds-shadow-popover:0 2px 8px rgba(0,0,0,.15);--cds-radius:8px;--cds-pad-lg:16px;--cds-font-size-caption:13px;--cds-font-size-body:14px;--cds-font-size-heading:19px;--cds-font-weight-medium:600;--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var(--font-anthropic-sans);overflow-x:clip}
+.im{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+</style></head><body>
+<p id="load-error" hidden style="padding:16px">The readings could not be loaded. Please refresh the page.</p>
+<style>
+.im{display:flex;flex-direction:column;gap:32px;color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+.im h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:28px;margin:0 0 8px}
+.im h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.im p{margin:0;max-width:75ch}
+.im .im-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-body)}
+.im-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:12px}
+.im-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.im-big{font-family:var(--font-anthropic-serif);font-size:32px;font-variant-numeric:tabular-nums;line-height:1.2}
+.im-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:12px;margin-top:12px;min-height:150px}
+.im-panel{position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:10px 12px;min-width:0}
+.im-head{display:flex;justify-content:space-between;gap:8px;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.im-head b{font-weight:var(--cds-font-weight-medium)}
+.im-state{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);min-height:1.4em}
+.im-bad{color:var(--color-bad)}.im-warn{color:var(--color-warn)}
+.im-panel svg{display:block;width:100%;overflow:visible}
+.im-panel svg text{font-size:11px;fill:var(--cds-text-secondary);font-family:var(--font-anthropic-sans)}
+.im-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:4px 8px;font-size:12px;white-space:nowrap;z-index:2}
+.im-row{display:grid;grid-template-columns:64px 1fr 48px;gap:10px;align-items:center;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums;padding:3px 0}
+.im-track{position:relative;height:14px}
+.im-bar{height:14px;border-radius:0 4px 4px 0}
+.im-lim{position:absolute;top:-3px;bottom:-3px;width:0;border-left:1.5px dashed var(--cds-chart-reference)}
+.im-scroll{overflow-x:auto;margin-top:12px}
+.im-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.im-table th,.im-table td{padding:6px 10px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.im-table th:first-child,.im-table td:first-child,.im-table th:last-child,.im-table td:last-child{text-align:left}
+.im-table th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.im-table td:last-child{white-space:normal;min-width:220px}
+.im-map{position:relative;max-width:900px;margin-top:12px;background:#fff;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.im-map>img{display:block;width:100%;height:auto;border-radius:var(--cds-radius)}
+.im-pins{position:absolute;inset:0}
+.im-pin{position:absolute;width:3.4%;aspect-ratio:1;min-width:14px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid transparent;background:none;padding:0;cursor:pointer}
+.im-pin:hover,.im-pin:focus-visible,.im-pin[aria-pressed=true]{border-color:#1a1a1a;outline:none}
+.im-pin.im-bad{border:4px solid #dc3c3d;background:rgba(220,60,61,.18)}
+.im-pin.im-warn{border:4px solid #f18a59;background:rgba(241,138,89,.22)}
+.im-pins .im-tip{white-space:normal;width:max-content;max-width:min(230px,60%);z-index:3}
+.im-key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
+.im-key i{display:inline-block;width:22px;border-top:1.5px dashed;vertical-align:middle;margin-right:6px}
+</style>
+<div class="im">
+<header id="top">
+<h1>Dairy Farm Walk instrumentation monitoring</h1>
+<p>Latest readings, to <b data-draw="asof" data-source="counts" data-field="latest_date" data-row="0">—</b>: <b data-draw="n-lim" data-source="counts" data-field="over_limit" data-row="0">—</b> over work suspension level, <b data-draw="n-al" data-source="counts" data-field="over_alert" data-row="0">—</b> over alert level, and <b data-draw="n-ta" data-source="counts" data-field="stopped_over_alert" data-row="0">—</b> over alert when stopped.</p>
+<p class="im-sub">The newest readings are from ABV Technology report <b data-draw="rep" data-source="counts" data-field="report" data-row="0">—</b>. This page is checked every evening for new reports.</p>
+</header>
+<section id="attention"><h2>Needs attention</h2><div class="im-cards" data-draw="attention" data-source="latest"></div></section>
+<section id="closest" data-embeddable><h2>Closest to the limit</h2><p class="im-sub">Latest reading as a share of the upper limit, for the 12 highest. The dashed line is 100%.</p><div data-draw="closest" data-source="latest" style="min-height:260px;margin-top:12px"></div></section>
+<section id="locations"><h2>Where the instruments are</h2><p class="im-sub">ABV's instrument location plan (drawing K25011-ERSS-ST51-Plan 06), from INS-117. Point at or tap a marker for its position and latest reading. Red is over work suspension. Orange is over alert, or was when stopped.</p>
+<div class="im-map"><img src="plan.webp" alt="Site plan with Chestnut Close to the north, Petir Road to the east and Dairy Farm Walk to the south, showing each instrument around the site edge"><div class="im-pins" data-draw="pins" data-source="locations latest"></div></div>
+<p class="im-sub" style="margin-top:8px">The plan labels ground markers GS and building markers BS. V2, the vibration meter, is not on the plan, and its records give only "Dairy Farm Walk".</p>
+<details id="location-list" style="margin-top:12px"><summary>List of all locations</summary><div class="im-scroll"><table class="im-table" data-source="locations" data-row-key="instrument"><thead><tr><th data-field="instrument">Instrument</th><th data-field="side" style="text-align:left">Side of site</th><th data-field="location">Location</th></tr></thead><tbody data-draw="locrows"></tbody></table></div></details></section>
+<section id="inclinometers"><h2>Inclinometers</h2><p class="im-sub">Largest movement towards the site, in mm. I1 was stopped, so it is only in the table.</p>
+<div class="im-key"><span class="im-warn"><i></i>Alert level</span><span class="im-bad"><i></i>Work suspension, pre-determined or vibration limit</span></div>
+<div class="im-grid" data-draw="g" data-grp="INC" data-source="readings latest"></div></section>
+<section id="prisms"><h2>Survey prisms</h2><p class="im-sub">Movement in mm. dE is towards Petir Road, dN is along Petir Road and dRL is vertical. P01 stopped on 15 December.</p><div class="im-grid" data-draw="g" data-grp="PRISM" data-source="readings latest"></div></section>
+<section id="water"><h2>Water standpipes</h2><p class="im-sub">Change in water level since the first reading, in metres. History starts on 1 December 2026, the earliest reading listed in INS-117.</p><div class="im-grid" data-draw="g" data-grp="WATER" data-source="readings latest"></div></section>
+<section id="ground"><h2>Ground settlement markers</h2><p class="im-sub">Change in level since the first reading, in mm. Negative means settlement.</p><div class="im-grid" data-draw="g" data-grp="GSM" data-source="readings latest"></div></section>
+<section id="building"><h2>Building settlement markers</h2><p class="im-sub">Change in level since 23 May 2026, in mm.</p><div class="im-grid" data-draw="g" data-grp="BSM" data-source="readings latest"></div></section>
+<section id="tilt"><h2>Tilt plates</h2><p class="im-sub">Change in tilt, in minutes of arc. History starts on 3 November 2026, the earliest reading listed in INS-117.</p><div class="im-grid" data-draw="g" data-grp="TILT" data-source="readings latest"></div></section>
+<section id="vibration"><h2>Vibration</h2><p class="im-sub">Highest daily particle velocity at V2, in mm/s.</p><div class="im-grid" data-draw="g" data-grp="VIB" data-source="readings latest"></div></section>
+<section id="all"><h2>All latest readings</h2><p class="im-sub">Previous is the reading before the latest one. V2 compares the highest value in each report.</p>
+<div class="im-scroll"><table class="im-table" data-source="latest" data-row-key="instrument"><thead><tr><th data-field="instrument">Instrument</th><th data-field="unit">Unit</th><th data-field="previous">Previous</th><th data-field="value">Latest</th><th data-field="change">Change</th><th data-field="alert">Alert ±</th><th data-field="limit">Limit ±</th><th data-field="pct_of_limit">% of limit</th><th data-field="status">Status</th><th data-field="note">Note</th></tr></thead><tbody data-draw="rows"></tbody></table></div></section>
+<details id="notes"><summary>How these figures were taken</summary><p style="margin-top:8px">Latest figures, water, tilt and vibration are from the printed tables, as is everything after report INS-117. Older inclinometer, prism and settlement history is measured off the report's plotted charts, to about 0.3 mm for inclinometers and P01, 0.5 mm for P02 and 1 mm for settlement. ABV's chart shows P01 dN at about 28.5 mm on 15 December but its table says 29.7 mm, and the table is used here.</p></details>
+</div>
+
+<script src="d3.min.js"></script>
+<script>
+const DATA={},calcs={},draws={};
+const dash={colors:['light-dark(#257de0,#5aa5f2)'],
+ data:id=>({status:'ok',data:calcs[id]?calcs[id].fn(...calcs[id].inputs.map(i=>DATA[i])):DATA[id]}),
+ calc:(id,c)=>{calcs[id]=c},
+ draw:(n,fn)=>{draws[n]=fn;if(DATA.latest)document.querySelectorAll('[data-draw="'+n+'"]').forEach(fn)}};
+let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;Object.keys(draws).forEach(n=>dash.draw(n,draws[n]))}});
+Promise.all(['readings','latest','locations'].map(n=>fetch(n+'.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.text()}).then(t=>[n,d3.csvParse(t)]))).then(a=>{Object.assign(DATA,Object.fromEntries(a));Object.keys(draws).forEach(n=>dash.draw(n,draws[n]))}).catch(()=>{document.getElementById('load-error').hidden=false});
+</script>
+<script>
+dash.calc('counts',{inputs:['latest'],title:'Instrument counts by status',description:'Number of latest readings in each status.',fn:(latest)=>{const n=s=>latest.filter(r=>r.status===s).length;return[{over_limit:n('Over work suspension'),over_alert:n('Over alert'),stopped_over_alert:n('Terminated, last over alert'),latest_date:latest.map(r=>r.reading_date).sort().at(-1),report:latest.map(r=>r.report).sort().at(-1)}]}});
+const put=(name,f)=>dash.draw(name,el=>{const c=dash.data('counts');el.textContent=c.status==='ok'?String(c.data[0][f]):'—'});
+put('rep','report');dash.draw('asof',el=>{const c=dash.data('counts');el.textContent=c.status==='ok'?d3.utcFormat('%-d %B %Y')(d3.utcParse('%Y-%m-%d')(c.data[0].latest_date)):'—'});put('n-lim','over_limit');put('n-al','over_alert');put('n-ta','stopped_over_alert');
+const E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const tone=s=>s==='Over work suspension'?'im-bad':/over alert/i.test(s)?'im-warn':'';
+const color=s=>s==='Over work suspension'?'var(--color-bad)':/over alert/i.test(s)?'var(--color-warn)':dash.colors[0];
+const mark=(e,r,f)=>{e.dataset.source='latest';e.dataset.field=f;e.dataset.where='instrument='+encodeURIComponent(r.instrument);return e};
+const wait=(el,...ids)=>{const s=ids.map(i=>dash.data(i).status);if(s.every(x=>x==='ok'))return false;el.replaceChildren(E(el.tagName==='TBODY'?'tr':'p','im-sub',s.includes('error')&&el.tagName!=='TBODY'?'These readings could not be loaded.':''));return true};
+dash.draw('attention',el=>{if(wait(el,'latest'))return;
+ el.replaceChildren(...dash.data('latest').data.filter(r=>tone(r.status)).sort((a,b)=>b.pct_of_limit-a.pct_of_limit).map(r=>{const c=E('div','im-card');c.append(E('div','im-sub',r.instrument));const b=E('div','im-big');b.append(mark(E('span','',r.value),r,'value'),' '+r.unit);const s=E('div',tone(r.status),r.status);const l=E('div','im-sub');l.append('Alert ',mark(E('span','',r.alert),r,'alert'),', limit ',mark(E('span','',r.limit),r,'limit'));const n=E('p','',r.note);n.style.marginTop='8px';c.append(b,s,l,n);return c}))});
+dash.draw('closest',el=>{if(wait(el,'latest'))return;
+ const d=[...dash.data('latest').data].sort((a,b)=>b.pct_of_limit-a.pct_of_limit).slice(0,12),m=Math.max(110,d3.max(d,r=>+r.pct_of_limit));
+ el.replaceChildren(...d.map(r=>{const w=E('div','im-row'),t=E('div','im-track'),b=E('div','im-bar'),l=E('div','im-lim');b.style.width=r.pct_of_limit/m*100+'%';b.style.background=color(r.status);l.style.left=100/m*100+'%';t.append(b,l);const v=E('span');v.append(mark(E('span','',r.pct_of_limit),r,'pct_of_limit'),'%');w.append(E('span','',r.instrument),t,v);return w}))});
+const dom={INC:r=>[0,Math.max(+r.limit,Math.abs(r.value))*1.12],PRISM:r=>[-r.limit*1.12,r.limit*1.12],WATER:()=>[-3.3,.6],GSM:()=>[-28,28],BSM:()=>[-11,11],TILT:()=>[-7.6,7.6],VIB:()=>[0,3.3]};
+const P=d3.utcParse('%Y-%m-%d'),F=d3.utcFormat('%-d %b %Y');
+dash.draw('g',el=>{if(wait(el,'readings','latest'))return;
+ const g=el.dataset.grp,by=d3.group(dash.data('readings').data.filter(r=>r.grp===g),r=>r.instrument),L=dash.data('latest').data.filter(r=>r.grp===g&&by.has(r.instrument));
+ const ps=L.map(r=>{const p=E('div','im-panel');p.id='p-'+r.instrument.replace(/\W/g,'-');const h=E('div','im-head'),v=E('span');v.append(mark(E('span','',r.value),r,'value'),' '+r.unit);h.append(E('b','',r.instrument),v);p.append(h,E('div','im-state '+tone(r.status),r.status==='Within limits'?'':r.status));return p});
+ el.replaceChildren(...ps);
+ L.forEach((r,i)=>{const p=ps[i],W=Math.max(140,p.clientWidth-24),H=110,s=by.get(r.instrument).map(q=>({d:P(q.date),v:+q.value})).sort((a,b)=>a.d-b.d);
+  const m={l:32,r:6,t:6,b:18},x=d3.scaleUtc(d3.extent(s,q=>q.d),[m.l,W-m.r]),y=d3.scaleLinear(dom[g](r),[H-m.b,m.t]);
+  const svg=d3.select(p).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label',`${r.instrument}: ${s[0].v} ${r.unit} on ${F(s[0].d)} to ${s.at(-1).v} on ${F(s.at(-1).d)}, lowest ${d3.min(s,q=>q.v)}, highest ${d3.max(s,q=>q.v)}. Alert ${r.alert||'none'}, limit ${r.limit}.`);
+  const yt=y.ticks(4);svg.append('g').selectAll('line').data(yt).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y).attr('y2',y).style('stroke',q=>q===0?'var(--cds-chart-axis)':'var(--cds-chart-grid)');
+  svg.append('g').selectAll('text').data(yt).join('text').attr('x',m.l-5).attr('y',y).attr('dy','.35em').attr('text-anchor','end').text(q=>q);
+  const [lo,hi]=y.domain();[[r.alert,'var(--color-warn)'],[r.limit,'var(--color-bad)']].forEach(([a,c])=>{if(a)[+a,-a].filter(q=>q>lo&&q<hi).forEach(q=>svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(q)).attr('y2',y(q)).style('stroke',c).style('stroke-dasharray','6 4'))});
+  const ft=d3.utcFormat('%-d %b');svg.append('text').attr('x',m.l).attr('y',H-4).text(ft(s[0].d));svg.append('text').attr('x',W-m.r).attr('y',H-4).attr('text-anchor','end').text(ft(s.at(-1).d));
+  svg.append('path').attr('d',d3.line(q=>x(q.d),q=>y(q.v))(s)).style('fill','none').style('stroke',dash.colors[0]).style('stroke-width',1.8).style('stroke-linejoin','round');
+  const dot=svg.append('circle').attr('r',3.5).attr('cx',x(s.at(-1).d)).attr('cy',y(s.at(-1).v)).style('fill',dash.colors[0]);
+  const tip=E('div','im-tip');tip.style.display='none';p.append(tip);const n=svg.node(),bi=d3.bisector(q=>q.d).center;
+  n.onpointermove=e=>{const b=n.getBoundingClientRect(),q=s[bi(s,x.invert((e.clientX-b.left)*W/b.width))];dot.attr('cx',x(q.d)).attr('cy',y(q.v));tip.textContent=`${F(q.d)}: ${q.v} ${r.unit}`;tip.style.display='';tip.style.left=Math.max(0,Math.min(x(q.d)-50,p.clientWidth-tip.offsetWidth-2))+'px';tip.style.top='22px'};
+  n.onpointerleave=()=>{tip.style.display='none';dot.attr('cx',x(s.at(-1).d)).attr('cy',y(s.at(-1).v))};
+ })});
+const sev=s=>s==='Over work suspension'?2:/over alert/i.test(s)?1:0;
+dash.draw('pins',el=>{const a=dash.data('locations'),b=dash.data('latest');if(a.status!=='ok'||b.status!=='ok'){el.replaceChildren();return}
+ const tip=E('div','im-tip');tip.style.display='none';let held=null;
+ const pins=a.data.map(l=>{const ns=l.instrument.split(' and '),rs=b.data.filter(r=>ns.some(n=>r.instrument===n||r.instrument.startsWith(n+' '))),w=[...rs].sort((p,q)=>sev(q.status)-sev(p.status))[0];
+  const vals=rs.map(r=>`${r.instrument}: ${r.value} ${r.unit}`).join(', '),st=w?w.status:'';
+  const p=E('button','im-pin '+(w?tone(st):''));p.type='button';p.style.left=l.x_pct+'%';p.style.top=l.y_pct+'%';p.setAttribute('aria-label',`${l.instrument}. ${l.side}. ${l.location}. ${vals}. ${st}`);p.setAttribute('aria-pressed','false');
+  const show=()=>{const h=E('div','',l.instrument);h.style.fontWeight='500';tip.replaceChildren(h,E('div','',l.side+'. '+l.location+'.'),E('div','',vals),E('div','',st));tip.style.display='';const W=el.clientWidth,x=l.x_pct/100*W,y=l.y_pct/100*el.clientHeight;tip.style.left=Math.max(4,Math.min(x-tip.offsetWidth/2,W-tip.offsetWidth-4))+'px';tip.style.top=(y-tip.offsetHeight-18<0?y+18:y-tip.offsetHeight-18)+'px'};
+  const hide=()=>{if(!held)tip.style.display='none'};
+  p.onpointerenter=()=>{if(!held)show()};p.onpointerleave=hide;p.onfocus=()=>{if(!held)show()};p.onblur=hide;
+  p.onclick=()=>{const same=held===p;if(held)held.setAttribute('aria-pressed','false');held=same?null:p;if(held){p.setAttribute('aria-pressed','true');show()}else hide()};return p});
+ el.replaceChildren(...pins,tip)});
+dash.draw('locrows',el=>{const L=dash.data('locations');if(L.status!=='ok'){el.replaceChildren();return}
+ el.replaceChildren(...L.data.map(r=>{const t=E('tr');['instrument','side','location'].forEach((k,i)=>{const d=E('td','',r[k]);if(i===1)d.style.textAlign='left';t.append(d)});return t}))});
+dash.draw('rows',el=>{const L=dash.data('latest');if(L.status!=='ok'){el.replaceChildren();return}
+ el.replaceChildren(...L.data.map(r=>{const t=E('tr');['instrument','unit','previous','value','change','alert','limit','pct_of_limit','status','note'].forEach(k=>t.append(E('td',k==='status'?tone(r.status):'',r[k]??'')));return t}))});
+</script>
+
+</body></html>
