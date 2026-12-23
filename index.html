@@ -48,10 +48,34 @@
 .im-pins .im-tip{white-space:normal;width:max-content;max-width:min(230px,60%);z-index:3}
 .im-key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
 .im-key i{display:inline-block;width:22px;border-top:1.5px dashed;vertical-align:middle;margin-right:6px}
+.im-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px 16px;margin-bottom:8px}
+.im .im-top h1{margin:0}
+.im-print{font:600 14px/1.4 var(--font-anthropic-sans);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--cds-border);border-radius:var(--cds-radius);padding:9px 16px;cursor:pointer}
+.im-print:hover{border-color:var(--color-fg)}.im-print:focus-visible{outline:2px solid #257de0;outline-offset:2px}.im-print:disabled{opacity:.5;cursor:default}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+:root{color-scheme:light!important}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.im-print,.im-tip,.im details:not([open]){display:none!important}
+.im{display:block;max-width:none;padding:0}
+.im>*{margin-bottom:18px}
+.im h2,.im .im-sub{break-after:avoid}
+.im-card,.im-panel,.im-row,.im-map,.im-table tr,#closest{break-inside:avoid}
+.im-cards,.im-grid{grid-template-columns:repeat(3,1fr);gap:8px;min-height:0}
+.im-card{padding:10px}.im-card p{font-size:13px}.im-big{font-size:24px}
+.im-map{max-width:82%;margin-left:auto;margin-right:auto}
+.im p{break-inside:avoid}
+#locations{break-before:page}#locations .im-map+.im-sub{break-after:auto}
+.im-scroll{overflow:visible}
+#all{break-before:page}
+.im-table{font-size:9.5px}.im-table th,.im-table td{padding:3px 4px}
+.im-table th{white-space:normal;vertical-align:bottom}.im-table thead{display:table-header-group}
+.im-table td:last-child{min-width:0}
+}
 </style>
 <div class="im">
 <header id="top">
-<h1>Dairy Farm Walk instrumentation monitoring</h1>
+<div class="im-top"><h1>Dairy Farm Walk instrumentation monitoring</h1><button type="button" class="im-print" id="print" disabled>Print report</button></div>
 <p>Latest readings, to <b data-draw="asof" data-source="counts" data-field="latest_date" data-row="0">—</b>: <b data-draw="n-lim" data-source="counts" data-field="over_limit" data-row="0">—</b> over work suspension level, <b data-draw="n-al" data-source="counts" data-field="over_alert" data-row="0">—</b> over alert level, and <b data-draw="n-ta" data-source="counts" data-field="stopped_over_alert" data-row="0">—</b> over alert when stopped.</p>
 <p class="im-sub">The newest readings are from ABV Technology report <b data-draw="rep" data-source="counts" data-field="report" data-row="0">—</b>. This page is checked every evening for new reports.</p>
 </header>
@@ -83,7 +107,7 @@ const dash={colors:['light-dark(#257de0,#5aa5f2)'],
  calc:(id,c)=>{calcs[id]=c},
  draw:(n,fn)=>{draws[n]=fn;if(DATA.latest)document.querySelectorAll('[data-draw="'+n+'"]').forEach(fn)}};
 let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;Object.keys(draws).forEach(n=>dash.draw(n,draws[n]))}});
-Promise.all(['readings','latest','locations','starts'].map(n=>fetch(n+'.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.text()}).then(t=>[n,d3.csvParse(t)]))).then(a=>{Object.assign(DATA,Object.fromEntries(a));Object.keys(draws).forEach(n=>dash.draw(n,draws[n]))}).catch(()=>{document.getElementById('load-error').hidden=false});
+Promise.all(['readings','latest','locations','starts'].map(n=>fetch(n+'.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.text()}).then(t=>[n,d3.csvParse(t)]))).then(a=>{Object.assign(DATA,Object.fromEntries(a));Object.keys(draws).forEach(n=>dash.draw(n,draws[n]));const b=document.getElementById('print');b.onclick=()=>window.print();b.disabled=false}).catch(()=>{document.getElementById('load-error').hidden=false});
 </script>
 <script>
 dash.calc('counts',{inputs:['latest'],title:'Instrument counts by status',description:'Number of latest readings in each status.',fn:(latest)=>{const n=s=>latest.filter(r=>r.status===s).length;return[{over_limit:n('Over work suspension'),over_alert:n('Over alert'),stopped_over_alert:n('Terminated, last over alert'),latest_date:latest.map(r=>r.reading_date).sort().at(-1),report:latest.map(r=>r.report).sort().at(-1)}]}});
