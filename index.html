@@ -3,7 +3,8 @@
 <meta name="claude:search" content="Instrumentation monitoring page for the Dairy Farm Walk construction site: trend charts, a clickable instrument location map and a table of latest readings against alert and work suspension levels. Checked every evening for new monitoring reports.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{color-scheme:light dark;--color-fg:light-dark(#1a1a1a,#efefef);--color-fg-muted:light-dark(#5e5e5e,#a8a8a8);--color-bg:light-dark(#fff,#161616);--color-panel:light-dark(#fff,#1f1f1f);--color-border-line:light-dark(#dedede,#383838);--color-bad:light-dark(#c22b2c,#f07a7a);--color-warn:light-dark(#a8530a,#f2a65a);--cds-chart-grid:light-dark(#ececec,#2e2e2e);--cds-chart-axis:light-dark(#bdbdbd,#555);--cds-chart-reference:light-dark(#666,#aaa);--cds-text-secondary:light-dark(#5e5e5e,#a8a8a8);--cds-surface-popover:light-dark(#fff,#2a2a2a);--cds-border:light-dark(#ccc,#444);--cds-shadow-popover:0 2px 8px rgba(0,0,0,.15);--cds-radius:8px;--cds-pad-lg:16px;--cds-font-size-caption:13px;--cds-font-size-body:14px;--cds-font-size-heading:19px;--cds-font-weight-medium:600;--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif}
+@font-face{font-family:"Geist";src:url("geist.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{color-scheme:light dark;--color-fg:light-dark(#1a1a1a,#efefef);--color-fg-muted:light-dark(#5e5e5e,#a8a8a8);--color-bg:light-dark(#fff,#161616);--color-panel:light-dark(#fff,#1f1f1f);--color-border-line:light-dark(#dedede,#383838);--color-bad:light-dark(#c22b2c,#f07a7a);--color-warn:light-dark(#a8530a,#f2a65a);--cds-chart-grid:light-dark(#ececec,#2e2e2e);--cds-chart-axis:light-dark(#bdbdbd,#555);--cds-chart-reference:light-dark(#666,#aaa);--cds-text-secondary:light-dark(#5e5e5e,#a8a8a8);--cds-surface-popover:light-dark(#fff,#2a2a2a);--cds-border:light-dark(#ccc,#444);--cds-shadow-popover:0 2px 8px rgba(0,0,0,.15);--cds-radius:8px;--cds-pad-lg:16px;--cds-font-size-caption:13px;--cds-font-size-body:14px;--cds-font-size-heading:19px;--cds-font-weight-medium:600;--font-anthropic-sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--font-anthropic-serif:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var(--font-anthropic-sans);overflow-x:clip}
 .im{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
@@ -11,7 +12,7 @@
 <p id="load-error" hidden style="padding:16px">The readings could not be loaded. Please refresh the page.</p>
 <style>
 .im{display:flex;flex-direction:column;gap:32px;color:var(--color-fg);font-family:var(--font-anthropic-sans)}
-.im h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:28px;margin:0 0 8px}
+.im h1{font-family:var(--font-anthropic-serif);font-weight:700;font-size:28px;margin:0 0 8px}
 .im h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
 .im p{margin:0;max-width:75ch}
 .im .im-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-body)}
