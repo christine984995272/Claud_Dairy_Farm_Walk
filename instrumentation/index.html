@@ -82,7 +82,7 @@
 <section id="attention"><h2>Needs attention</h2><div class="im-cards" data-draw="attention" data-source="latest"></div></section>
 <section id="closest" data-embeddable><h2>Closest to the limit</h2><p class="im-sub">Latest reading as a share of the upper limit, for the 12 highest. The dashed line is 100%.</p><div data-draw="closest" data-source="latest" style="min-height:260px;margin-top:12px"></div></section>
 <section id="locations"><h2>Where the instruments are</h2><p class="im-sub">ABV's instrument location plan (drawing K25011-ERSS-ST51-Plan 06), from INS-117. Point at or tap a marker for its position and latest reading. Red is over work suspension. Orange is over alert, or was when stopped.</p>
-<div class="im-map"><img src="../plan.webp" alt="Site plan with Chestnut Close to the north, Petir Road to the east and Dairy Farm Walk to the south, showing each instrument around the site edge"><div class="im-pins" data-draw="pins" data-source="locations latest"></div></div>
+<div class="im-map"><img src="plan.webp" alt="Site plan with Chestnut Close to the north, Petir Road to the east and Dairy Farm Walk to the south, showing each instrument around the site edge"><div class="im-pins" data-draw="pins" data-source="locations latest"></div></div>
 <p class="im-sub" style="margin-top:8px">The plan labels ground markers GS and building markers BS. V2, the vibration meter, is not on the plan, and its records give only "Dairy Farm Walk".</p>
 <details id="location-list" style="margin-top:12px"><summary>List of all locations</summary><div class="im-scroll"><table class="im-table" data-source="locations" data-row-key="instrument"><thead><tr><th data-field="instrument">Instrument</th><th data-field="side" style="text-align:left">Side of site</th><th data-field="location">Location</th><th style="text-align:left">Started</th><th style="text-align:left">Terminated</th></tr></thead><tbody data-draw="locrows"></tbody></table></div></details></section>
 <section id="inclinometers"><h2>Inclinometers</h2><p class="im-sub">Largest movement towards the site, in mm. I1 was stopped, so it is only in the table.</p>
@@ -99,7 +99,7 @@
 <details id="notes"><summary>How these figures were taken</summary><p style="margin-top:8px">The start date is the day of each instrument's initial reading in ABV's reports. V2 is the exception: its earliest reading found is 19 May 2026, in INS-039, and it may have started earlier. GSM33A replaced the damaged GSM33 on 14 July 2026. The termination date is the day given in ABV's report INS-117: P01, W1 and I1 were terminated on 19 December 2026. A blank means no termination has been reported.</p><p style="margin-top:8px">Latest figures, water, tilt and vibration are from the printed tables, as is everything after report INS-117. Older inclinometer, prism and settlement history is measured off the report's plotted charts, to about 0.3 mm for inclinometers and P01, 0.5 mm for P02 and 1 mm for settlement. ABV's chart shows P01 dN at about 28.5 mm on 15 December but its table says 29.7 mm, and the table is used here.</p></details>
 </div>
 
-<script src="../d3.min.js"></script>
+<script src="d3.min.js"></script>
 <script>
 const DATA={},calcs={},draws={};
 const dash={colors:['light-dark(#257de0,#5aa5f2)'],
@@ -107,7 +107,7 @@ const dash={colors:['light-dark(#257de0,#5aa5f2)'],
  calc:(id,c)=>{calcs[id]=c},
  draw:(n,fn)=>{draws[n]=fn;if(DATA.latest)document.querySelectorAll('[data-draw="'+n+'"]').forEach(fn)}};
 let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;Object.keys(draws).forEach(n=>dash.draw(n,draws[n]))}});
-Promise.all(['readings','latest','locations','starts'].map(n=>fetch("../"+n+'.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.text()}).then(t=>[n,d3.csvParse(t)]))).then(a=>{Object.assign(DATA,Object.fromEntries(a));Object.keys(draws).forEach(n=>dash.draw(n,draws[n]));const b=document.getElementById('print');b.onclick=()=>window.print();b.disabled=false}).catch(()=>{document.getElementById('load-error').hidden=false});
+Promise.all(['readings','latest','locations','starts'].map(n=>fetch(n+'.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.text()}).then(t=>[n,d3.csvParse(t)]))).then(a=>{Object.assign(DATA,Object.fromEntries(a));Object.keys(draws).forEach(n=>dash.draw(n,draws[n]));const b=document.getElementById('print');b.onclick=()=>window.print();b.disabled=false}).catch(()=>{document.getElementById('load-error').hidden=false});
 </script>
 <script>
 dash.calc('counts',{inputs:['latest'],title:'Instrument counts by status',description:'Number of latest readings in each status.',fn:(latest)=>{const n=s=>latest.filter(r=>r.status===s).length;return[{over_limit:n('Over work suspension'),over_alert:n('Over alert'),stopped_over_alert:n('Terminated, last over alert'),latest_date:latest.map(r=>r.reading_date).sort().at(-1),report:latest.map(r=>r.report).sort().at(-1)}]}});
