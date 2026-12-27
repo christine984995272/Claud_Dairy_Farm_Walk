@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPVC drawing update check</title>
+<meta name="claude:search" content="A checker for PPVC and precast shop drawing updates, block by block, built from daily project emails. Pick a block to see its DD and RD drawing grid by storey and unit, coloured by tracker status, with cells that need changing outlined and the email trail behind each one. Includes a searchable log of every drawing email with tick boxes. Similar to a submittal register or drawing status board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--pn:light-dark(#fff,#23201d);--ink:light-dark(#141210,#efebe6);--mu:light-dark(#5b554e,#a59e95);--ln:light-dark(#cdc8c0,#3b3632);--fill:light-dark(#dcd8d1,#2c2824);--br:light-dark(#c8371e,#f0674b);--pr:light-dark(#d96c22,#c9651f);--dn:light-dark(#2f7f60,#2f8a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--br);outline-offset:2px}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:3px solid var(--ink)}
+header h1{font-size:clamp(32px,5vw,48px);font-weight:800;letter-spacing:-.01em}
+.lede{margin:.5rem 0 0;color:var(--mu);max-width:64ch}
+.lede strong{color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),max-content));gap:12px 44px;margin-top:1.25rem}
+@media(max-width:600px){.figs{grid-template-columns:1fr 1fr;gap:12px 20px}}
+.fig b{display:block;font-size:clamp(36px,5vw,52px);font-weight:800;line-height:1}
+.fig span{color:var(--mu);font-size:14px}
+.fig.hot b{color:var(--br)}
+</style>
+<header class="band"><div class="wrap">
+<h1>PPVC drawing update check</h1>
+<p class="lede" id="lede">Loading…</p>
+<div class="figs" id="figs"></div>
+</div></header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+.tabs{display:flex;gap:8px;padding:12px 8px 10px 2px;overflow-x:auto}
+.tabs a{flex:none;display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:6px 14px;border:1px solid var(--ln);border-radius:8px;background:var(--pn);text-decoration:none;color:var(--ink);position:relative;line-height:1.25}
+.tabs a b{font-size:17px}
+.tabs a small{font-size:13px;color:var(--mu)}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs a[aria-current=page] small{color:inherit;opacity:.85}
+.tabs i{position:absolute;top:-8px;right:-6px;min-width:22px;height:22px;border-radius:11px;background:var(--br);color:#fff;font:700 13px/22px "Schibsted Grotesk",sans-serif;text-align:center;font-style:normal;padding-inline:5px}
+</style>
+<nav class="band" style="padding-block:0"><div class="wrap tabs" id="tabs" aria-label="Blocks"></div></nav>
+
+<main>
+<style>
+h2.sec{font-size:clamp(24px,3vw,32px);font-weight:800;margin-top:6px}
+.sub{color:var(--mu);margin:.35rem 0 0;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin:14px 0 32px}
+.card{display:flex;flex-direction:column;gap:10px;background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:16px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--ink)}
+.ct{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.ct b{font-size:24px;font-weight:800}
+.ct span{font-size:14px;color:var(--mu)}
+.ct strong{color:var(--ink)}
+.card p{margin:0;font-size:15px}
+.mini{display:grid;gap:2px}
+.mini i{height:12px;border-radius:1px;background:var(--pn);box-shadow:inset 0 0 0 1px var(--ln)}
+.mini i.p,.mini i.r{background:var(--pr);box-shadow:none}
+.mini i.d{background:var(--dn);box-shadow:none}
+.mini i.chg{box-shadow:0 0 0 2px var(--br);position:relative;z-index:1}
+.mini i.x{background:transparent;box-shadow:none}
+.chn{align-self:flex-start;font-size:13px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--br);color:#fff}
+.chn.z{background:var(--fill);color:var(--mu)}
+.vf{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:16px 18px;margin:0 0 28px}
+.vf h3{font-size:20px;font-weight:800}
+.vf ol{margin:8px 0 0;padding-left:1.4em}
+.vf li{margin:6px 0}
+.vf li b{white-space:nowrap}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.fl button{min-height:44px;padding:0 14px;border:1px solid var(--ln);border-radius:999px;background:var(--pn);cursor:pointer;font-size:14px;font-weight:600}
+.fl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.srch{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px}
+.srch input[type=search]{font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--ln);border-radius:8px;background:var(--pn);flex:1 1 240px}
+.srch label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer;font-size:15px}
+.srch input[type=checkbox]{width:20px;height:20px;accent-color:var(--ink)}
+#lc{color:var(--mu);font-size:14px}
+ul.ls{list-style:none;margin:0;padding:0}
+#log{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:4px 16px;margin-top:12px}
+.it{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 6px;padding:10px 0;border-top:1px solid var(--ln)}
+.it:first-child{border-top:0}
+.it p{margin:2px 0 0}
+.it.dn p,.it.dn .meta{opacity:.45}
+.tk{display:flex;justify-content:center;padding-top:1px;min-height:44px;cursor:pointer}
+.tk input{width:22px;height:22px;margin:0;accent-color:var(--ink);cursor:pointer}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--mu)}
+.meta time{font-weight:700;color:var(--ink)}
+.tg{font-size:13px;font-weight:700;padding:1px 7px;border-radius:4px;border:1px solid var(--ln);color:var(--ink);white-space:nowrap}
+.tg.sub{background:var(--pr);color:#fff;border-color:transparent}
+.tg.ok{background:var(--dn);color:#fff;border-color:transparent}
+.tg.rr{background:var(--br);color:#fff;border-color:transparent}
+.tg.rfi{border-color:var(--ink)}
+.rf,.bk{font-weight:700;color:var(--ink)}
+.none{padding:10px 0;color:var(--mu)}
+</style>
+<section id="ov" class="band"><div class="wrap">
+<h2 class="sec">Each block after the email updates</h2>
+<p class="sub">Squares show the tracker as it should read after the update. Red outline = a cell to change. P = in progress, C = fully complete.</p>
+<div class="cards" id="cards"></div>
+<div class="vf" id="vfy"></div>
+<h2 class="sec" id="logh">Every drawing email</h2>
+<p class="sub">Tick an email once you have dealt with it. Ticks stay in this browser only.</p>
+<div class="fl" id="fb" role="group" aria-label="Block filter"></div>
+<div class="fl" id="ft" role="group" aria-label="Type filter"></div>
+<div class="srch"><input type="search" id="q" placeholder="Search drawing no., unit or text (e.g. SHP-0137, C8P)" aria-label="Search emails"><label><input type="checkbox" id="hide">Hide ticked</label><span id="lc" aria-live="polite"></span></div>
+<ul class="ls" id="log"></ul>
+</div></section>
+
+<style>
+.bhead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
+.bhead h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+#bc{font-weight:700;margin:.4rem 0 0}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg button{min-height:44px;padding:0 16px;border:0;background:var(--pn);cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cp{min-height:44px;padding:0 16px;border:1px solid var(--ln);border-radius:8px;background:var(--pn);cursor:pointer;font-weight:600}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mu);margin:0 0 12px;padding:0;list-style:none}
+.lg li{display:flex;align-items:center;gap:6px}
+.lg i{width:20px;height:20px;border-radius:3px;display:inline-grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;background:var(--pn);border:1px solid var(--ln)}
+.g{display:grid;gap:2px;background:var(--ln);border:2px solid var(--ln);border-radius:6px;overflow:hidden}
+.g>*{background:var(--pn)}
+.g .hc,.g .lb,.g .hu,.g .ty{background:var(--fill)}
+.hc,.lb{padding:10px 12px;font-weight:700;font-size:14px}
+.lb small,.hu small{display:block;font-weight:500;color:var(--mu);font-size:13px}
+.hu{padding:8px;text-align:center;font-size:14px}
+.ty{padding:6px;text-align:center;font-size:13px;font-weight:600;display:grid;place-items:center}
+.g .x{background:var(--fill);opacity:.5}
+.g .tm{display:grid;gap:2px;background:var(--ln)}
+.c{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:68px;width:100%;border:0;padding:6px;cursor:pointer;background:var(--pn);text-align:center;line-height:1.2}
+.c.p,.c.r{background:var(--pr);color:#fff}
+.c.d{background:var(--dn);color:#fff}
+.c:hover{filter:brightness(.95)}
+.c.chg{outline:3px solid var(--br);outline-offset:-3px}
+.c.watch{outline:2px dashed currentColor;outline-offset:-6px}
+.c.sel{box-shadow:inset 0 0 0 6px var(--ink)}
+.ex{width:26px;height:26px;border-radius:50%;background:#fff;color:var(--br);font-weight:800;line-height:26px;font-size:18px}
+.bd{font-size:13px;font-weight:700;padding:3px 6px;border-radius:4px}
+.bd.chg{background:var(--br);color:#fff}
+.bd.watch{background:var(--pn);color:var(--ink);border:1px solid var(--ink)}
+.bd.ok{background:#fff;color:#1f6b4f}
+.mn{font-size:13px}
+.mn b{display:block}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:20px;align-items:start}
+.panel{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:18px}
+.panel h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.ss{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.pill{padding:4px 10px;border-radius:999px;font-size:14px;font-weight:700;border:1px solid var(--ln)}
+.pill.p,.pill.r{background:var(--pr);color:#fff;border-color:transparent}
+.pill.d{background:var(--dn);color:#fff;border-color:transparent}
+.note{margin:6px 0 10px;font-weight:600}
+#bvfy .vf{margin:20px 0 0}
+</style>
+<section id="bv" class="band" hidden><div class="wrap">
+<div class="bhead">
+<div><h2 id="bt"></h2><p class="lede" id="bs"></p><p id="bc"></p></div>
+<div class="ctl"><div class="seg" role="group" aria-label="Show tracker"><button type="button" id="mNow">Tracker now</button><button type="button" id="mAft">After update</button></div><button type="button" class="cp" id="cp">Copy changes</button></div>
+</div>
+<ul class="lg">
+<li><i></i>Not started</li><li><i style="background:var(--pr);border:0"></i>In progress</li><li><i style="background:var(--dn);border:0"></i>Fully complete</li><li><i style="background:var(--pr);border:0;color:#fff">!</i>Revise / resubmit</li><li><i style="outline:3px solid var(--br);outline-offset:-3px"></i>Change in tracker</li><li><i style="border:2px dashed var(--ink)"></i>Waiting (SLKS, Kimly or RFI)</li>
+</ul>
+<div class="scroll"><div class="g" id="grid"></div></div>
+<div class="two">
+<div class="panel" id="det" aria-live="polite"></div>
+<div class="panel"><h3>Other drawing emails for this block</h3><p class="sub" style="margin:0 0 4px">Precast, CBP, penetration and RFI items that sit outside the tracker grid.</p><ul class="ls" id="oth"></ul></div>
+</div>
+<div id="bvfy"></div>
+</div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--ln);color:var(--mu);font-size:14px}
+</style>
+<footer class="band"><div class="wrap">Built from the Dairy Farm Walk project emails and updated daily. Tracker figures are read from the DD + RD shop drawing control screenshots of 18 Dec 2026. Review aid only, not a consultant approval record.</div></footer>
+
+<script>
+{
+const S={ns:'Not started',p:'In progress',d:'Fully complete',r:'Revise / resubmit'};
+const SH={p:'In progress',d:'Complete'};
+const T={sub:'Submitted',ok:'Approved',rr:'Revise & resubmit',rfi:'RFI',slks:'SLKS / Kimly',info:'Info'};
+let B=[],M=[],E=[],V=[],D={};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const has=(list,v)=>list.split(',').includes(v);
+const mk=(b,c)=>M.find(m=>m.b===b&&m.c===c);
+const now=(r,i)=>Array.isArray(r.s)?r.s[i]:r.s;
+const fd=d=>{const [md,t]=d.split(' ');return `${+md.split('-')[1]} Dec${t?' '+t:''}`};
+const key=e=>[e[0],e[2],e[4],e[5].slice(0,28)].join('|');
+const bl=s=>'Blk '+s.split(',').join(', ');
+const pc=a=>`P${a[0]}\u00b7C${a[1]}`;
+
+const st={mode:'now',sel:'',selB:'',q:'',fb:'all',ft:'all',hide:false};
+let done=new Set();
+try{const v=JSON.parse(localStorage.getItem('ppvc-check-v1')||'{}');done=new Set(v.done||[]);if(v.mode)st.mode=v.mode}catch(e){}
+const save=()=>{try{localStorage.setItem('ppvc-check-v1',JSON.stringify({done:[...done],mode:st.mode}))}catch(e){}};
+
+function cells(b){
+  const out=[];
+  b.rows.forEach(r=>{
+    if(r.types)return;
+    if(r.span){out.push({id:r.k,r,i:-1});return}
+    b.units.forEach((u,i)=>{
+      if(r.tie)(r.tie[i]||[]).forEach((m,j)=>out.push({id:`${r.k}:${i}:${j}`,r,i,j,m}));
+      else out.push({id:`${r.k}:${i}`,r,i});
+    });
+  });
+  return out;
+}
+const sAft=(b,c)=>{const m=mk(b.id,c.id);return m&&m.k==='chg'?m.to:now(c.r,c.i)};
+const count=(b,f)=>{let p=0,d=0;cells(b).forEach(c=>{const s=f(c);if(s==='p'||s==='r')p++;else if(s==='d')d++});return [p,d]};
+const nowC=b=>count(b,c=>now(c.r,c.i)),aftC=b=>count(b,c=>sAft(b,c));
+function cname(b,c){
+  if(c.i<0)return `${c.r.l} \u00b7 whole block`;
+  let s=`${c.r.l} \u00b7 Unit ${b.u0+c.i} ${b.units[c.i]}`;
+  if(c.m)s+=` \u00b7 ${c.m[0]} (${c.m[1]})`;
+  const t1=b.rows.find(r=>r.types);
+  if(c.r.k==='s1'&&t1)s+=` \u00b7 type ${t1.types[c.i]}`;
+  return s;
+}
+const cnameById=(bid,cid)=>{const b=B.find(x=>x.id===bid);const c=b&&cells(b).find(x=>x.id===cid);return c?cname(b,c):''};
+
+function item(e,showB){
+  const k=key(e),on=done.has(k);
+  return `<li class="it${on?' dn':''}"><label class="tk"><input type="checkbox" data-k="${esc(k)}"${on?' checked':''}><span class="sr">Mark as checked</span></label><div><div class="meta"><time>${fd(e[2])}</time>${showB?`<span class="bk">${esc(bl(e[0]))}</span>`:''}<span class="tg ${e[3]}">${T[e[3]]}</span>${e[4]?`<span class="rf">${esc(e[4])}</span>`:''}</div><p>${esc(e[5])}</p></div></li>`;
+}
+const newest=(a,z)=>a[2]<z[2]?1:a[2]>z[2]?-1:0;
+
+function figs(){
+  const ch=M.filter(m=>m.k==='chg').length,w=M.filter(m=>m.k==='watch').length;
+  $('figs').innerHTML=`<div class="fig hot"><b>${ch}</b><span>tracker cells to change</span></div><div class="fig"><b>${w}</b><span>drawings waiting on SLKS, Kimly or an RFI</span></div><div class="fig"><b>${V.length}</b><span>points to confirm before updating</span></div><div class="fig"><b>${E.length}</b><span>drawing emails logged</span></div>`;
+}
+function tabs(cur){
+  $('tabs').innerHTML=`<a href="#all"${cur==='all'?' aria-current="page"':''}><b>All blocks</b><small>Summary and log</small></a>`+B.map(b=>{
+    const a=pc(nowC(b)),z=pc(aftC(b)),n=M.filter(m=>m.b===b.id&&m.k==='chg').length;
+    return `<a href="#blk${b.id}"${cur===b.id?' aria-current="page"':''}><b>Blk ${b.id}</b><small>${a}${a!==z?' \u2192 '+z:''}</small>${n?`<i aria-label="${n} cells to change">${n}</i>`:''}</a>`;
+  }).join('');
+}
+const sq=(b,c,sty)=>{const m=mk(b.id,c.id);return `<i class="${sAft(b,c)}${m&&m.k==='chg'?' chg':''}"${sty?` style="${sty}"`:''}></i>`};
+function mini(b){
+  let h='';
+  b.rows.forEach(r=>{
+    if(r.types)return;
+    if(r.span){h+=sq(b,{id:r.k,r,i:-1},'grid-column:1/-1');return}
+    b.units.forEach((u,i)=>{
+      if(r.tie){h+=r.tie[i]?sq(b,{id:`${r.k}:${i}:0`,r,i}):'<i class="x"></i>';return}
+      h+=sq(b,{id:`${r.k}:${i}`,r,i});
+    });
+  });
+  return `<div class="mini" style="grid-template-columns:repeat(${b.units.length},1fr)" aria-hidden="true">${h}</div>`;
+}
+function cards(){
+  $('cards').innerHTML=B.map(b=>{
+    const a=pc(nowC(b)),z=pc(aftC(b)),n=M.filter(m=>m.b===b.id&&m.k==='chg').length;
+    return `<a class="card" href="#blk${b.id}"><div class="ct"><b>Blk ${b.id}</b><span>${a}${a!==z?` \u2192 <strong>${z}</strong>`:' \u00b7 no change'}</span></div>${mini(b)}<p>${esc(b.sum)}</p><span class="chn${n?'':' z'}">${n?n+' to change':'No tracker change'}</span></a>`;
+  }).join('');
+}
+function vfy(el,bid){
+  const list=bid==='all'?V:V.filter(v=>has(v[0],bid));
+  $(el).innerHTML=list.length?`<div class="vf"><h3>Check before updating the tracker</h3><ol>${list.map(v=>`<li><b>${esc(bl(v[0]))} \u00b7 ${esc(v[1])}:</b> ${esc(v[2])}</li>`).join('')}</ol></div>`:'';
+}
+function chips(){
+  const bs=['all',...B.map(b=>b.id)],ts=['all',...Object.keys(T)];
+  $('fb').innerHTML=bs.map(v=>`<button type="button" data-v="${v}" aria-pressed="${st.fb===v}">${v==='all'?'All blocks':'Blk '+v}</button>`).join('');
+  $('ft').innerHTML=ts.map(v=>`<button type="button" data-v="${v}" aria-pressed="${st.ft===v}">${v==='all'?'All types':T[v]}</button>`).join('');
+}
+function log(){
+  const q=st.q.trim().toLowerCase();
+  const rows=E.filter(e=>(st.fb==='all'||has(e[0],st.fb))&&(st.ft==='all'||e[3]===st.ft)&&(!q||[bl(e[0]),e[4],e[5],e[1]?cnameById(e[0],e[1]):''].join(' ').toLowerCase().includes(q))&&!(st.hide&&done.has(key(e)))).sort(newest);
+  $('log').innerHTML=rows.map(e=>item(e,true)).join('')||'<li class="none">Nothing matches these filters.</li>';
+  $('lc').textContent=`${rows.length} of ${E.length} emails`;
+}
+
+function btn(b,c){
+  const m=mk(b.id,c.id),s=st.mode==='aft'?sAft(b,c):now(c.r,c.i);
+  let h='';
+  if(c.m)h+=`<span class="mn"><b>${esc(c.m[0])}</b>${esc(c.m[1])}</span>`;
+  if(s==='r')h+='<span class="ex" aria-hidden="true">!</span>';
+  if(m)h+=`<span class="bd ${m.k}">${esc(m.k==='chg'?(st.mode==='aft'?'Updated':'\u2192 '+SH[m.to]):m.k==='ok'?'\u2713 Confirmed':m.t)}</span>`;
+  const cls=['c',s,m?m.k:'',st.sel===c.id?'sel':''].filter(Boolean).join(' ');
+  return `<button type="button" class="${cls}" data-c="${esc(c.id)}" aria-pressed="${st.sel===c.id}" aria-label="${esc(cname(b,c)+': '+S[s])}">${h}</button>`;
+}
+function grid(b){
+  const n=b.units.length,el=$('grid');
+  el.style.gridTemplateColumns=`8.5rem repeat(${n},minmax(6.75rem,1fr))`;
+  el.style.minWidth=`calc(8.5rem + ${n} * 6.75rem + ${n*2+6}px)`;
+  let h='<div class="hc">Storey</div>'+b.units.map((u,i)=>`<div class="hu"><small>Unit ${b.u0+i}</small><b>${esc(u)}</b></div>`).join('');
+  b.rows.forEach(r=>{
+    h+=`<div class="lb">${esc(r.l)}${r.sub?`<small>${esc(r.sub)}</small>`:''}</div>`;
+    if(r.types){h+=r.types.map(t=>`<div class="ty">${esc(t)}</div>`).join('');return}
+    if(r.span){h+=`<div style="grid-column:2/-1;display:grid">${btn(b,{id:r.k,r,i:-1})}</div>`;return}
+    b.units.forEach((u,i)=>{
+      if(r.tie){const ms=r.tie[i];h+=ms?`<div class="tm">${ms.map((m,j)=>btn(b,{id:`${r.k}:${i}:${j}`,r,i,j,m})).join('')}</div>`:'<div class="x"></div>';return}
+      h+=btn(b,{id:`${r.k}:${i}`,r,i});
+    });
+  });
+  el.innerHTML=h;
+}
+function detail(b){
+  const all=cells(b),c=all.find(x=>x.id===st.sel)||all[0];
+  const m=mk(b.id,c.id),s0=now(c.r,c.i),s1=sAft(b,c);
+  const ev=E.filter(e=>has(e[0],b.id)&&e[1]&&has(e[1],c.id)).sort(newest);
+  $('det').innerHTML=`<h3>${esc(cname(b,c))}</h3><div class="ss"><span class="pill ${s0}">Tracker now: ${S[s0]}</span>${s1!==s0?`<span aria-hidden="true">\u2192</span><span class="pill ${s1}">Set to: ${S[s1]}</span>`:''}</div>${m?`<p class="note">${esc(m.n)}</p>`:''}<ul class="ls">${ev.map(e=>item(e,false)).join('')||'<li class="none">No emails about this drawing from 8 to 18 Dec. Pick an outlined cell to see what changed.</li>'}</ul>`;
+}
+function other(b){
+  const ev=E.filter(e=>has(e[0],b.id)&&!e[1]).sort(newest);
+  $('oth').innerHTML=ev.map(e=>item(e,false)).join('')||'<li class="none">None in this period.</li>';
+}
+function showBlock(b){
+  if(st.selB!==b.id){st.selB=b.id;const f=M.find(m=>m.b===b.id);st.sel=f?f.c:cells(b)[0].id}
+  $('bt').textContent=`Blk ${b.id} \u00b7 Units ${b.u0}\u2013${b.u0+b.units.length-1}`;
+  $('bs').textContent=b.sum;
+  const a=pc(nowC(b)),z=pc(aftC(b));
+  $('bc').textContent=a===z?`Tracker ${a} \u00b7 no change needed`:`Tracker ${a} \u2192 ${z} after update`;
+  $('mNow').setAttribute('aria-pressed',String(st.mode!=='aft'));
+  $('mAft').setAttribute('aria-pressed',String(st.mode==='aft'));
+  $('cp').textContent='Copy changes';
+  grid(b);detail(b);other(b);vfy('bvfy',b.id);
+}
+const cur=()=>B.find(x=>'blk'+x.id===location.hash.slice(1));
+function route(){
+  const b=cur();
+  $('ov').hidden=!!b;$('bv').hidden=!b;
+  tabs(b?b.id:'all');
+  if(b)showBlock(b);else{cards();vfy('vfy','all');chips();log()}
+}
+
+$('grid').addEventListener('click',ev=>{
+  const t=ev.target.closest('button[data-c]');const b=cur();if(!t||!b)return;
+  st.sel=t.dataset.c;grid(b);detail(b);
+  const el=$('grid').querySelector(`button[data-c="${CSS.escape(st.sel)}"]`);if(el)el.focus({preventScroll:true});
+  const r=$('det').getBoundingClientRect();if(r.top>innerHeight-80)$('det').scrollIntoView({block:'start'});
+});
+$('mNow').addEventListener('click',()=>{st.mode='now';save();route()});
+$('mAft').addEventListener('click',()=>{st.mode='aft';save();route()});
+$('cp').addEventListener('click',async()=>{
+  const b=cur();if(!b)return;
+  const lines=M.filter(m=>m.b===b.id&&m.k==='chg').map(m=>{const c=cells(b).find(x=>x.id===m.c);return `- ${cname(b,c)}: ${S[now(c.r,c.i)]} -> ${S[m.to]} (${m.n})`});
+  const txt=`Blk ${b.id} tracker updates (emails to ${D.lastEmail})\n`+(lines.length?lines.join('\n'):'- No tracker change');
+  try{await navigator.clipboard.writeText(txt);$('cp').textContent='Copied'}catch(e){$('cp').textContent='Copy not allowed here'}
+});
+$('fb').addEventListener('click',ev=>{const t=ev.target.closest('button[data-v]');if(!t)return;st.fb=t.dataset.v;chips();log()});
+$('ft').addEventListener('click',ev=>{const t=ev.target.closest('button[data-v]');if(!t)return;st.ft=t.dataset.v;chips();log()});
+$('q').addEventListener('input',()=>{st.q=$('q').value;log()});
+$('hide').addEventListener('change',()=>{st.hide=$('hide').checked;log()});
+document.addEventListener('change',ev=>{
+  const k=ev.target.dataset&&ev.target.dataset.k;if(!k)return;
+  if(ev.target.checked)done.add(k);else done.delete(k);save();
+  document.querySelectorAll('input[data-k]').forEach(i=>{if(i.dataset.k===k){i.checked=ev.target.checked;i.closest('li').classList.toggle('dn',ev.target.checked)}});
+  if(st.hide&&!$('ov').hidden)log();
+});
+addEventListener('hashchange',()=>{route();const n=document.querySelector('nav');if(scrollY>n.offsetTop)n.scrollIntoView({block:'start'})});
+addEventListener('claude:export',e=>e.detail.setRows('#log',E.slice().sort(newest).map(x=>({Date:fd(x[2]),Block:bl(x[0]),Type:T[x[3]],Ref:x[4],Drawing:x[1]?x[1].split(',').map(c=>cnameById(x[0],c)).join('; '):'',Update:x[5],Checked:done.has(key(x))?'Yes':'No'}))));
+
+const H=window.claude&&window.claude.hot;
+const boot=d=>{if(d&&typeof d==='object')Object.assign(st,d);$('q').value=st.q||'';$('hide').checked=!!st.hide;route()};
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;B=d.blocks;M=d.marks;E=d.entries;V=d.verify;
+  $('lede').innerHTML=`Project emails from 8 Dec to ${esc(d.lastEmail)}, checked against the DD + RD shop drawing control (tracker as at ${esc(d.trackerDate)}). <strong>${esc(d.headline)}</strong>`;
+  $('logh').textContent=`Every drawing email, 8 Dec to ${fd(d.entries.map(e=>e[2]).sort().pop()).replace(/ \d\d:\d\d$/,'')}`;
+  figs();
+  if(H&&H.snapshot)H.snapshot(()=>st);
+  if(H&&H.ready)H.ready(boot);else boot(H&&H.data?H.data:{});
+}).catch(e=>{$('lede').textContent='The drawing data could not be loaded ('+e.message+').'});
+}
+</script>
+</body>
+</html>

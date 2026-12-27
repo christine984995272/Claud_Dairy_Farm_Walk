@@ -1,0 +1,1704 @@
+{
+"asAt": "2026-12-27",
+"lastEmail": "27 Dec 2026 20:42",
+"trackerDate": "18 Dec 2026",
+"headline": "BCA approved the ST12 roof, Blk 50 and 52 parapet walls and the Blk 56 D2P units were approved with comments; the six Blk 62 units are still with KCL.",
+"blocks": [
+{
+"id": "50",
+"u0": 1,
+"units": [
+"B3H",
+"B5H",
+"B6H-M",
+"B7H-S-M",
+"B7H-S",
+"B6H",
+"B5H-M",
+"B3H-M"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–6",
+"sub": "Typical",
+"s": "d"
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "p"
+}
+],
+"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T."
+},
+{
+"id": "52",
+"u0": 9,
+"units": [
+"B3H",
+"C7P",
+"B6H-M",
+"B7H-S-M",
+"B7H-S",
+"C4P",
+"C10S",
+"B3H-M"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–6",
+"sub": "Typical",
+"s": "d"
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "p"
+}
+],
+"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec. Roof 3D module drawings are back from SLKS (balance on 21 Dec) but not yet with KCL."
+},
+{
+"id": "54",
+"u0": 17,
+"units": [
+"C9S-M",
+"C6P",
+"B4H",
+"C5P-M",
+"D1",
+"B4H-M"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–6",
+"sub": "Typical",
+"s": "d"
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "p"
+}
+],
+"sum": "Roof 2D approved with comments, and BCA approved the ST12 roof on 23 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec. Roof 3D still with SLKS/Kimly."
+},
+{
+"id": "56",
+"u0": 23,
+"units": [
+"D2P-M",
+"D2P",
+"E2",
+"E1"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "t10",
+"l": "Tie-back ≈L10",
+"sub": "TC4",
+"tie": {
+"1": [
+[
+"D2P-M1",
+"T5-P03"
+],
+[
+"D2P-M4",
+"T5-P04"
+]
+],
+"2": [
+[
+"E2-M1",
+"T5-P15"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t5",
+"l": "Tie-back ≈L5",
+"sub": "TC4",
+"tie": {
+"1": [
+[
+"D2P-M1",
+"T5-P03"
+],
+[
+"D2P-M4",
+"T5-P04"
+]
+],
+"2": [
+[
+"E2-M1",
+"T5-P15"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–13",
+"sub": "Typical",
+"s": [
+"r",
+"r",
+"d",
+"d"
+]
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "ns"
+}
+],
+"sum": "D2P and D2P-M (D2Px) Rev A DD + RD were resubmitted on 21 Dec and approved with comments on 22 Dec, so all four typical units are now approved. E2-M1 tie-back modules need extra rebar and a thicker bottom slab."
+},
+{
+"id": "58",
+"u0": 27,
+"units": [
+"B2P-M",
+"D1M",
+"C1M",
+"B8S-M",
+"B8S",
+"C5P-M",
+"C9S",
+"B2P"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "t10",
+"l": "Tie-back ≈L10",
+"sub": "TC3",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T4-P06"
+],
+[
+"B8S-M2x",
+"T4-P08"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T4-P11"
+],
+[
+"B8S-M2",
+"T4-P09"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t5",
+"l": "Tie-back ≈L5",
+"sub": "TC3",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T4-P06"
+],
+[
+"B8S-M2x",
+"T4-P08"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T4-P11"
+],
+[
+"B8S-M2",
+"T4-P09"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–13",
+"sub": "Typical",
+"s": "d"
+},
+{
+"k": "s1t",
+"l": "Storey 1 type",
+"types": [
+"B2P-M(P)",
+"D1M(P)",
+"B6H-M(P)",
+"A1S-M(P)",
+"B8S(P)",
+"C5P-M(P)",
+"C9S-M(P)",
+"B2P-M(P)"
+]
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "ns"
+}
+],
+"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). PWB approved with comments on 21 Dec. TC3 tie-back modules need extra rebar and a thicker bottom slab."
+},
+{
+"id": "60",
+"u0": 35,
+"units": [
+"B1",
+"C1",
+"C5P",
+"B8S-M",
+"B8S",
+"C3P",
+"C2-M",
+"B1-M"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "t12",
+"l": "Tie-back L12",
+"sub": "TC5",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T6-P05"
+],
+[
+"B8S-M2x",
+"T6-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T6-P10"
+],
+[
+"B8S-M2",
+"T6-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t9",
+"l": "Tie-back L9",
+"sub": "TC5",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T6-P05"
+],
+[
+"B8S-M2x",
+"T6-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T6-P10"
+],
+[
+"B8S-M2",
+"T6-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t4",
+"l": "Tie-back L4",
+"sub": "TC5",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T6-P05"
+],
+[
+"B8S-M2x",
+"T6-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T6-P10"
+],
+[
+"B8S-M2",
+"T6-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–16",
+"sub": "Typical",
+"s": "ns"
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "ns"
+}
+],
+"sum": "Still nothing submitted to KCL as PPVC DD/RD. SLKS sent B8S, B8Sx, B1 and B1x drawings on 23–24 Dec; C1 and C3P are also with Kimly."
+},
+{
+"id": "62",
+"u0": 43,
+"units": [
+"B2P-M",
+"C2",
+"C3P-M",
+"B8S-M",
+"B8S",
+"C8P",
+"D1",
+"B2P"
+],
+"rows": [
+{
+"k": "r3",
+"l": "Roof 3D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "r2",
+"l": "Roof 2D",
+"span": 1,
+"s": "ns"
+},
+{
+"k": "t12",
+"l": "Tie-back L12",
+"sub": "TC6",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T7-P05"
+],
+[
+"B8S-M2x",
+"T7-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T7-P10"
+],
+[
+"B8S-M2",
+"T7-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t9",
+"l": "Tie-back L9",
+"sub": "TC6",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T7-P05"
+],
+[
+"B8S-M2x",
+"T7-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T7-P10"
+],
+[
+"B8S-M2",
+"T7-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "t4",
+"l": "Tie-back L4",
+"sub": "TC6",
+"tie": {
+"3": [
+[
+"B8S-M1x",
+"T7-P05"
+],
+[
+"B8S-M2x",
+"T7-P07"
+]
+],
+"4": [
+[
+"B8S-M1",
+"T7-P10"
+],
+[
+"B8S-M2",
+"T7-P08"
+]
+]
+},
+"s": "ns"
+},
+{
+"k": "typ",
+"l": "Storey 2–16",
+"sub": "Typical",
+"s": "ns"
+},
+{
+"k": "s1",
+"l": "Storey 1",
+"s": "ns"
+}
+],
+"sum": "Six units with KCL since 18 Dec, no reply yet. C2 and C3P-M DD were revised with M&E on 24 Dec but are not yet submitted."
+}
+],
+"marks": [
+{
+"b": "50",
+"c": "r2",
+"k": "chg",
+"to": "d",
+"n": "Parapet wall SHP-0128 approved with comments by KCL on 21 Dec. BCA approved the ST12 roof on 23 Dec."
+},
+{
+"b": "52",
+"c": "r2",
+"k": "chg",
+"to": "d",
+"n": "Parapet wall SHP-0127 approved with comments by KCL on 21 Dec. BCA approved the ST12 roof on 23 Dec."
+},
+{
+"b": "52",
+"c": "r3",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "Updated DD + RD on 18 Dec and the balance of the module drawings on 21 Dec came from SLKS; not yet submitted to KCL."
+},
+{
+"b": "54",
+"c": "r2",
+"k": "chg",
+"to": "d",
+"n": "SHP-0120 approved with comments on 10 Dec, and BCA approved the ST12 roof on 23 Dec."
+},
+{
+"b": "54",
+"c": "r3",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "SLKS revised the rebar and the 3D module on 16 Dec; the updated DD is still to come."
+},
+{
+"b": "56",
+"c": "typ:0",
+"k": "chg",
+"to": "d",
+"n": "D2Px Rev A DD and RD (SHP-0111B / 0111C) approved with comments by KCL on 22 Dec."
+},
+{
+"b": "56",
+"c": "typ:1",
+"k": "chg",
+"to": "d",
+"n": "D2P Rev A DD and RD (SHP-0110B / 0110C) approved with comments by KCL on 22 Dec."
+},
+{
+"b": "56",
+"c": "typ:3",
+"k": "ok",
+"n": "Green is right: DD and RD approved on 16 Dec, and the last mould (M6) on 18 Dec. It may change again because of RFI-MEP-0071 (shallower beam)."
+},
+{
+"b": "56",
+"c": "typ:2",
+"k": "ok",
+"n": "Green is right: DD and RD approved with comments on 11 Dec; points discussed were put on record on 21 Dec."
+},
+{
+"b": "56",
+"c": "t10:2:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "56",
+"c": "t5:2:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "58",
+"c": "s1:3",
+"k": "watch",
+"t": "Inputs ready",
+"n": "The A1S penetration drawing was approved on 8 Dec and the L1 starter bars were set out on 16 Dec, but no DD/RD for this Storey 1 type has been submitted."
+},
+{
+"b": "58",
+"c": "t10:3:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "58",
+"c": "t10:4:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "58",
+"c": "t5:3:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "58",
+"c": "t5:4:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "typ:0",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "B1 DD came from SLKS on 23 Dec and the RD on 24 Dec; other M&E services still pending. Not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:7",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "B1x DD came from SLKS on 23 Dec; other M&E services still pending. Not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:1",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "C1 DD + RD came from SLKS on 12 Dec; not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:3",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "B8Sx DD + RD came from SLKS on 23 Dec; not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:4",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "B8S DD + RD came from SLKS on 23 Dec; not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:5",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "C3P rebar came from SLKS on 15 Dec and its penetration drawing was approved with comments on 22 Dec; DD/RD not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "t12:3:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t12:3:1",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t12:4:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t9:3:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t9:3:1",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t9:4:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t4:3:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t4:3:1",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "60",
+"c": "t4:4:0",
+"k": "watch",
+"t": "Tie-back rebar",
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+},
+{
+"b": "62",
+"c": "typ:0",
+"k": "chg",
+"to": "p",
+"n": "SHP-0136 / 0136A submitted on 18 Dec, named \"B2Px\". No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:3",
+"k": "chg",
+"to": "p",
+"n": "SHP-0134 / 0134A submitted on 18 Dec, named \"B8Sx\". No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:4",
+"k": "chg",
+"to": "p",
+"n": "SHP-0133 / 0133A submitted on 18 Dec. No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:5",
+"k": "chg",
+"to": "p",
+"n": "SHP-0137 / 0137A submitted on 18 Dec (file the 18:20 email with the correct subject). No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:6",
+"k": "chg",
+"to": "p",
+"n": "SHP-0140 / 0140A submitted on 18 Dec. No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:7",
+"k": "chg",
+"to": "p",
+"n": "SHP-0135 / 0135A submitted on 18 Dec. No KCL reply yet."
+},
+{
+"b": "62",
+"c": "typ:1",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "KCL asked for the C2 penetration drawing to be revised (22 Dec); resubmitted as 0121A on 23 Dec. SLKS revised the C2 DD with M&E and resent the RD on 24 Dec. Not yet submitted to KCL."
+},
+{
+"b": "62",
+"c": "typ:2",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "SLKS sent the C3Px DD with M&E services on 24 Dec, to match the 15 Dec rebar. Not yet submitted to KCL."
+}
+],
+"entries": [
+[
+"50",
+"r2",
+"12-16 18:09",
+"sub",
+"SHP-0128",
+"Kimly submitted the Blk 50 lower-roof precast parapet wall to KCL."
+],
+[
+"50",
+"r2",
+"12-21 19:26",
+"ok",
+"SHP-0128",
+"KCL approved the Blk 50 lower-roof precast parapet wall with comments."
+],
+[
+"50,52,58",
+"",
+"12-22 07:54",
+"slks",
+"",
+"Kimly sent SLKS the KCL comments on the Blk 58 PWB and the Blk 50 and 52 parapet walls for action; also asked for top and bottom starter bars where beam 4-TB32 meets 4-TB30."
+],
+[
+"50",
+"",
+"12-14 11:40",
+"sub",
+"SHP-0124",
+"LR & UR CBP submitted to P&T and KCL."
+],
+[
+"50",
+"",
+"12-18 18:14",
+"rr",
+"SHP-0124",
+"KCL: revise and resubmit the LR & UR CBP, referring to its comments on Blk 54 (SHP-0122)."
+],
+[
+"50",
+"",
+"12-22 18:21",
+"rr",
+"SHP-0124",
+"P&T: revise and resubmit the LR & UR CBP (architectural comments only)."
+],
+[
+"52",
+"r2",
+"12-16 17:37",
+"sub",
+"SHP-0127",
+"Kimly submitted the Blk 52 lower-roof precast parapet wall to KCL."
+],
+[
+"52",
+"r2",
+"12-21 19:25",
+"ok",
+"SHP-0127",
+"KCL approved the Blk 52 lower-roof precast parapet wall with comments."
+],
+[
+"52",
+"r3",
+"12-18 08:13",
+"slks",
+"",
+"SLKS sent the updated lower-roof precast module DD and RD, revised to the Blk 54 comments: at least 2 corrugated pipes, drawing titles and markings. Not yet with KCL."
+],
+[
+"52",
+"r3",
+"12-21 22:24",
+"slks",
+"",
+"SLKS sent the balance of the Blk 52 lower-roof precast module drawings. Not yet with KCL."
+],
+[
+"52",
+"",
+"12-14 11:25",
+"sub",
+"SHP-0123",
+"LR & UR CBP submitted to P&T and KCL."
+],
+[
+"52",
+"",
+"12-18 18:14",
+"rr",
+"SHP-0123",
+"KCL: revise and resubmit the LR & UR CBP, referring to its comments on SHP-0122."
+],
+[
+"52",
+"",
+"12-22 18:09",
+"rr",
+"SHP-0123",
+"P&T: revise and resubmit the LR & UR CBP (architectural comments only)."
+],
+[
+"54",
+"r2",
+"12-08",
+"sub",
+"SHP-0120",
+"Blk 54 lower-roof precast parapet wall submitted to KCL."
+],
+[
+"54",
+"r2",
+"12-09 11:15",
+"sub",
+"SHP-0120",
+"Resubmitted to KCL; the earlier submission is to be ignored."
+],
+[
+"54",
+"r2",
+"12-10 14:09",
+"ok",
+"SHP-0120",
+"KCL approved with comments, noting the ST12 roof for Blk 50, 52 and 54 was still subject to BCA approval."
+],
+[
+"54",
+"r2",
+"12-10 15:58",
+"slks",
+"",
+"KCL comments passed to SLKS: move the horizontal link so it does not clash with the concealed socket (about 200 dia)."
+],
+[
+"50,52,54",
+"",
+"12-23 14:13",
+"ok",
+"ST12",
+"BCA approved ST12 (Blk 50, 52, 54 roof); notice of approval received, hard-copy drawings to follow."
+],
+[
+"54",
+"r3",
+"12-09 16:59",
+"slks",
+"",
+"SLKS sent rebar drawings for the Blk 54 lower-roof modules."
+],
+[
+"54",
+"r3",
+"12-16 08:54",
+"slks",
+"",
+"SLKS resent the rebar drawings updated to Kimly comments; the updated DD is to follow."
+],
+[
+"54",
+"r3",
+"12-16 14:34",
+"slks",
+"",
+"SLKS sent a revised lower-roof 3D module (CAD) to match the rebar. Not yet with KCL."
+],
+[
+"54",
+"",
+"12-14 08:20",
+"sub",
+"SHP-0122",
+"LR & UR CBP submitted to P&T and KCL."
+],
+[
+"54",
+"",
+"12-18 18:01",
+"rr",
+"SHP-0122",
+"KCL: revise and resubmit. Supports are mentioned in the text but not drawn on the plans and sections."
+],
+[
+"54",
+"",
+"12-22 17:44",
+"rr",
+"SHP-0122",
+"P&T: revise and resubmit, superseding its 18 Dec reply."
+],
+[
+"54",
+"",
+"12-23 18:23",
+"sub",
+"SHP-0122A",
+"Revision A of the Blk 54 LR & UR CBP submitted to P&T and KCL."
+],
+[
+"50,52,54",
+"",
+"12-18 10:05",
+"rfi",
+"RFI-MEP-0073",
+"P&T marked comments on the proposed service doghouses at the lower roof (Blk 50 to 54)."
+],
+[
+"50,52,54",
+"",
+"12-21 00:09",
+"rfi",
+"RFI-MEP-0073",
+"Squire Mech replied on the lower-roof service doghouses."
+],
+[
+"50,52,54",
+"",
+"12-21 19:04",
+"rfi",
+"RFI-MEP-0073A",
+"Rev 1 of the lower-roof service doghouse details sent to P&T and Squire Mech."
+],
+[
+"50,52,54",
+"",
+"12-23 09:29",
+"rfi",
+"RFI-MEP-0073A",
+"P&T revised reply: generally no objection (HR/DR riser diversion outside the HS setback discussed)."
+],
+[
+"50,52,54,56,58,60,62",
+"",
+"12-22 15:48",
+"info",
+"",
+"CSTECH sent the PE design calculation for the temporary roof precast parapet wall and PPVC propping."
+],
+[
+"56",
+"typ:3",
+"12-08",
+"sub",
+"SHP-0119 / 0119A",
+"PPVC DD and RD for E1 submitted to KCL."
+],
+[
+"56",
+"typ:3",
+"12-09 17:40",
+"rfi",
+"RFI-MEP-0071",
+"Proposal to reduce the depth of beam 5-TRB20/TRB21 (125x470) at E1 sent to KCL."
+],
+[
+"56",
+"typ:3",
+"12-16 08:49",
+"rfi",
+"RFI-MEP-0071",
+"KCL replied to the RFI."
+],
+[
+"56",
+"typ:3",
+"12-16 08:57",
+"ok",
+"SHP-0119",
+"KCL approved the E1 DD with comments, noting the unit changes because of RFI-MEP-0071."
+],
+[
+"56",
+"typ:3",
+"12-16 09:00",
+"ok",
+"SHP-0119A",
+"KCL approved the E1 RD with comments (same RFI note)."
+],
+[
+"56",
+"typ:3",
+"12-16 10:40",
+"rr",
+"SHP-0119A",
+"KCL: the last mould is missing from the RD; submit only that part for review."
+],
+[
+"56",
+"typ:3",
+"12-18 10:29",
+"ok",
+"E1-M6",
+"Approval with comments for E1-M6 passed to SLKS."
+],
+[
+"56",
+"typ:2",
+"12-11 17:48",
+"ok",
+"SHP-0118",
+"KCL approved the E2 DD with comments."
+],
+[
+"56",
+"typ:2",
+"12-11 17:50",
+"ok",
+"SHP-0118A",
+"KCL approved the E2 RD with comments."
+],
+[
+"56",
+"typ:2",
+"12-11 17:58",
+"rfi",
+"RFI-MEP-0064",
+"KCL asked for beam 5-TRB48 at E2 to be 170x450 (WC pipe recess)."
+],
+[
+"56",
+"typ:2",
+"12-21 13:51",
+"info",
+"SHP-0118",
+"Kimly put on record to KCL the points discussed and confirmed on the E2 DD."
+],
+[
+"56",
+"typ:0,typ:1",
+"12-18 15:34",
+"rfi",
+"RFI-MEP-0074",
+"D2P and D2PM unit keyhole and penetration adjustment sent to KCL for advice."
+],
+[
+"56",
+"typ:0,typ:1",
+"12-21 09:37",
+"rfi",
+"RFI-MEP-0074",
+"KCL replied to RFI-MEP-0074."
+],
+[
+"56",
+"typ:0,typ:1",
+"12-22 18:17",
+"info",
+"",
+"D2P and D2PM PPVC penetration drawings Rev 1, revised per KCL comments, circulated to M&E subcontractors."
+],
+[
+"56",
+"typ:1",
+"12-19 01:07",
+"slks",
+"",
+"SLKS sent the D2P rebar drawings Rev A, revised per KCL comments."
+],
+[
+"56",
+"typ:1",
+"12-21 00:04",
+"slks",
+"",
+"SLKS sent the D2P DD Rev A, revised per KCL comments."
+],
+[
+"56",
+"typ:1",
+"12-21 18:33",
+"sub",
+"SHP-0110B / 0110C",
+"D2P Rev A DD and RD submitted to KCL."
+],
+[
+"56",
+"typ:1",
+"12-22 16:21",
+"ok",
+"SHP-0110B / 0110C",
+"KCL approved the D2P Rev A DD and RD with comments."
+],
+[
+"56",
+"typ:0",
+"12-19 12:49",
+"slks",
+"",
+"SLKS sent the D2Px rebar drawings Rev A."
+],
+[
+"56",
+"typ:0",
+"12-21 00:08",
+"slks",
+"",
+"SLKS sent the D2Px DD Rev A, revised per KCL comments."
+],
+[
+"56",
+"typ:0",
+"12-21 18:40",
+"sub",
+"SHP-0111B / 0111C",
+"D2Px Rev A DD and RD submitted to KCL."
+],
+[
+"56",
+"typ:0",
+"12-22 16:23",
+"ok",
+"SHP-0111B / 0111C",
+"KCL approved the D2Px Rev A DD and RD with comments."
+],
+[
+"56",
+"",
+"12-18 08:59",
+"ok",
+"SHP-0121",
+"KCL approved the Blk 56 typical storey CBP with comments."
+],
+[
+"56",
+"",
+"12-23 20:05",
+"sub",
+"SHP-0121A",
+"Blk 56 1st & typical storey CBP plan and sections submitted to KCL."
+],
+[
+"56,58",
+"",
+"12-18 14:40",
+"sub",
+"SHP-0097B",
+"L1 combined penetration drawings (Blk 56 & 58) resubmitted to KCL."
+],
+[
+"56,58",
+"",
+"12-23 09:27",
+"sub",
+"SHP-0114A",
+"Revised L1 overall transfer plate layout (Blk 56 & 58) submitted to KCL."
+],
+[
+"56,58,60,62",
+"",
+"12-22 09:01",
+"slks",
+"",
+"Kimly sent SLKS the full TC3–TC6 tie-back designs: the adjacent PPVC bottom slab needs thickening for the additional rebar anchorage."
+],
+[
+"56,58,60,62",
+"",
+"12-23 17:49",
+"slks",
+"",
+"Kimly sent SLKS the list of affected modules: TC3 Blk 58 L5 & L10 (B8S-M1x, B8S-M1); TC4 Blk 56 L5 & L10 (E2-M1); TC5 Blk 60 L4, L9 & L12 (B8S-M1x, B8S-M2x, B8S-M1); TC6 Blk 62 L4, L9 and further levels."
+],
+[
+"56,58,60,62",
+"",
+"12-23 18:28",
+"sub",
+"STR-OTH-0014",
+"PE design reports for the TC1, TC3, TC4, TC5 and TC6 tie-backs submitted to KCL."
+],
+[
+"56,58,60,62",
+"",
+"12-18 10:04",
+"info",
+"ST06",
+"KCL sent the latest ST06 drawings for Blk 56, 58, 60 and 62 PPVC, capturing recent changes, for coordination."
+],
+[
+"58",
+"s1:3",
+"12-08",
+"ok",
+"SHP-0097 Rev 1",
+"KCL approved with comments the unit penetration drawing for A1S."
+],
+[
+"58",
+"",
+"12-16 00:39",
+"slks",
+"",
+"SLKS sent the Blk 58 level 1 starter bar setting-out for checking."
+],
+[
+"58",
+"",
+"12-18 10:07",
+"ok",
+"SHP-0116A",
+"KCL approved the Blk 58 1st & typical storey CBP with comments."
+],
+[
+"58",
+"",
+"12-21 09:17",
+"slks",
+"",
+"SLKS sent the B8S-M2 level 1 RD; one side wall is changed to a full wall."
+],
+[
+"58",
+"",
+"12-23 18:06",
+"sub",
+"SHP-0106D",
+"PPVC RD for B8Sx (1st storey), Blk 58, submitted to KCL."
+],
+[
+"58,60,62",
+"",
+"12-21 10:12",
+"info",
+"",
+"Kimly sent SLKS comments on the DD for the 2nd-storey wall opening of the B8S/B8Sx units (Blk 58, 60, 62)."
+],
+[
+"58",
+"",
+"12-14 14:51",
+"sub",
+"SHP-0108A",
+"Precast balcony for B8S & B8S(x) Rev A submitted to KCL."
+],
+[
+"58",
+"",
+"12-14 17:12",
+"sub",
+"SHP-0125",
+"Precast wall with beam (PWB) submitted to KCL."
+],
+[
+"58",
+"",
+"12-21 19:25",
+"ok",
+"SHP-0125",
+"KCL approved the Blk 58 precast wall with beam (PWB) with comments."
+],
+[
+"58,62",
+"",
+"12-15 18:21",
+"sub",
+"SHP-0126",
+"Precast staircase flight SS-01 (Blk 58) and SS-03 (Blk 62) submitted to KCL."
+],
+[
+"58,60,62",
+"",
+"12-10 00:33",
+"slks",
+"",
+"SLKS sent the precast blast door (SDP) drawings for Blk 58, 60 and 62. No sign yet of them going to KCL."
+],
+[
+"58,60,62",
+"",
+"12-18 09:45",
+"rfi",
+"RFI-MEP-0055",
+"PUB has no objection to shallow floor traps for units above the protected staircase."
+],
+[
+"50,52,54,56,58,60,62",
+"",
+"12-26 09:31",
+"slks",
+"",
+"SLKS sent precast household shelter drawings PHS-5THS2 and 5THS4 (RD, with DD for resubmission), and the PHS top-most level drawing (12:58)."
+],
+[
+"60",
+"typ:0,typ:7",
+"12-23 15:39",
+"slks",
+"",
+"SLKS sent the B1 and B1x DD, prepared from the WSO, PSI and M&E keyhole layout; other M&E services still pending."
+],
+[
+"60",
+"typ:0",
+"12-24 18:40",
+"slks",
+"",
+"SLKS sent the B1 rebar drawings (RD); unit still pending M&E services."
+],
+[
+"60",
+"typ:4",
+"12-23 01:11",
+"slks",
+"",
+"SLKS sent the B8S DD and RD for Blk 60."
+],
+[
+"60",
+"typ:3",
+"12-23 17:44",
+"slks",
+"",
+"SLKS sent the B8Sx DD and RD for Blk 60."
+],
+[
+"60",
+"typ:1",
+"12-12 22:21",
+"slks",
+"",
+"SLKS sent the C1 DD and RD shop drawings. Not yet with KCL."
+],
+[
+"60",
+"typ:1",
+"12-18 11:38",
+"sub",
+"MEP SHP-0128",
+"C1 MEP unit penetration drawings (1st storey and storeys 2–15) submitted to KCL."
+],
+[
+"60",
+"typ:5",
+"12-10 09:01",
+"sub",
+"MEP SHP-0122",
+"C3P MEP unit penetration drawings submitted to KCL."
+],
+[
+"60",
+"typ:5",
+"12-15 18:45",
+"slks",
+"",
+"SLKS sent the C3P rebar fabrication drawings. Not yet with KCL."
+],
+[
+"60",
+"typ:5",
+"12-22 14:21",
+"ok",
+"MEP SHP-0122",
+"KCL approved the C3P MEP penetration drawings (1st storey and 2nd–13th storey) with comments."
+],
+[
+"60",
+"typ:2",
+"12-21 18:46",
+"sub",
+"MEP SHP-0129",
+"C5P MEP unit penetration drawings (1st storey and 2nd–15th storey) submitted to KCL."
+],
+[
+"60",
+"",
+"12-18 12:18",
+"ok",
+"",
+"KCL approved the Blk 60 PPVC keyholes vs KO box drawing with minor comments."
+],
+[
+"60,62",
+"",
+"12-18 15:37",
+"sub",
+"SHP-0138",
+"L1 overall transfer plate & partial E-deck layout (Blk 60, 62) submitted to KCL."
+],
+[
+"60,62",
+"",
+"12-23 17:00",
+"rfi",
+"RFI-STR-0118",
+"KCL replied on the proposed construction joint for the L1 transfer plate (Blk 60 & 62)."
+],
+[
+"62",
+"typ:0",
+"12-18 18:13",
+"sub",
+"SHP-0136 / 0136A",
+"PPVC DD and RD for B2Px submitted to KCL."
+],
+[
+"62",
+"typ:3",
+"12-18 18:04",
+"sub",
+"SHP-0134 / 0134A",
+"PPVC DD and RD for B8Sx submitted to KCL."
+],
+[
+"62",
+"typ:4",
+"12-18 18:00",
+"sub",
+"SHP-0133 / 0133A",
+"PPVC DD and RD for B8S submitted to KCL."
+],
+[
+"62",
+"typ:5",
+"12-18 18:20",
+"sub",
+"SHP-0137 / 0137A",
+"PPVC DD and RD for C8P submitted to KCL. The 18:18 email had the wrong subject (B2Px); file the 18:20 resubmission."
+],
+[
+"62",
+"typ:6",
+"12-18 18:23",
+"sub",
+"SHP-0140 / 0140A",
+"PPVC DD and RD for D1 submitted to KCL."
+],
+[
+"62",
+"typ:6",
+"12-19 01:05",
+"slks",
+"",
+"SLKS sent its formal D1 DD and RD to Kimly (after the 18 Dec KCL submission)."
+],
+[
+"62",
+"typ:7",
+"12-18 18:09",
+"sub",
+"SHP-0135 / 0135A",
+"PPVC DD and RD for B2P submitted to KCL."
+],
+[
+"62",
+"typ:1",
+"12-21 16:09",
+"slks",
+"",
+"SLKS sent the C2 DD Rev 0 with M&E services."
+],
+[
+"62",
+"typ:1,typ:2",
+"12-22 14:47",
+"rr",
+"MEP SHP-0121",
+"KCL: Unit C2 MEP penetration drawing to be revised and resubmitted."
+],
+[
+"62",
+"typ:1",
+"12-22 15:08",
+"info",
+"",
+"Revised C2 penetration sizes and positions (Rev 1) sent to SLKS after a site discussion with KCL."
+],
+[
+"62",
+"typ:1,typ:2",
+"12-23 10:49",
+"sub",
+"MEP SHP-0121A",
+"C3PM & C2 MEP unit penetration drawings Rev 1 resubmitted to KCL."
+],
+[
+"62",
+"typ:1",
+"12-23 11:09",
+"slks",
+"",
+"Kimly sent SLKS comments on the C2 DD for revised input."
+],
+[
+"62",
+"typ:1",
+"12-24 18:18",
+"slks",
+"",
+"SLKS sent the revised C2 DD and resubmitted the RD to tally with the M&E. Not yet with KCL."
+],
+[
+"62",
+"typ:2",
+"12-15 00:10",
+"slks",
+"",
+"SLKS sent the C3PX rebar fabrication drawings."
+],
+[
+"62",
+"typ:2",
+"12-24 18:36",
+"slks",
+"",
+"SLKS sent the updated C3Px DD with M&E services, to tally with the rebar. Not yet with KCL."
+],
+[
+"62",
+"",
+"12-18 12:08",
+"ok",
+"",
+"KCL approved the Blk 62 PPVC keyholes vs KO box drawing."
+],
+[
+"62",
+"",
+"12-18 15:50",
+"sub",
+"SHP-0139",
+"L1 transfer plate CBP (Blk 62) submitted to KCL."
+]
+],
+"verify": [
+[
+"62",
+"Unit names",
+"The \"x\" names are taken as the mirrored \"-M\" units: B8Sx = Unit 46 B8S-M, B2Px = Unit 43 B2P-M, C3PX = Unit 45 C3P-M. The same is assumed for Blk 56 (D2Px = Unit 23 D2P-M) and Blk 60."
+],
+[
+"62",
+"Storeys covered",
+"The 18 Dec submission emails don't say whether the DD/RD cover Storey 1 or the TC6 tie-back modules. Check the PDFs before colouring those rows."
+],
+[
+"58",
+"Storey 1 B8Sx",
+"SHP-0106D (B8Sx L1 RD, 23 Dec) and the B8S-M2 L1 RD from SLKS do not match a Storey 1 type on the tracker by name. Decide which cell they belong to."
+],
+[
+"60",
+"SLKS stage",
+"Several units are only with SLKS/Kimly. Decide whether your tracker counts that as In progress."
+],
+[
+"56,58,60,62",
+"Tie-back modules",
+"The TC tie-back modules need extra rebar and a thicker bottom slab. Check whether already-approved drawings for these modules must be revised."
+],
+[
+"56,58,60,62",
+"New ST06",
+"KCL sent new ST06 PPVC drawings on 18 Dec. Compare them with the drawings already approved."
+]
+]
+}
