@@ -1,8 +1,8 @@
 {
-"asAt": "2026-12-27",
-"lastEmail": "27 Dec 2026 20:42",
+"asAt": "2026-12-28",
+"lastEmail": "28 Dec 2026 19:17",
 "trackerDate": "18 Dec 2026",
-"headline": "BCA approved the ST12 roof, Blk 50 and 52 parapet walls and the Blk 56 D2P units were approved with comments; the six Blk 62 units are still with KCL.",
+"headline": "Kimly sent KCL the first Blk 60 PPVC drawings (B8S and B8Sx) and the last two Blk 62 units (C2 and C3Px) on 28 Dec, so all eight Blk 62 typical units are now with KCL; no consultant replies on PPVC drawings came in.",
 "blocks": [
 {
 "id": "50",
@@ -42,7 +42,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T."
+"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T; Kimly answered P&T's comments on 28 Dec."
 },
 {
 "id": "52",
@@ -82,7 +82,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec. Roof 3D module drawings are back from SLKS (balance on 21 Dec) but not yet with KCL."
+"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. Roof 3D module drawings are back from SLKS (balance on 21 Dec) but not yet with KCL."
 },
 {
 "id": "54",
@@ -120,7 +120,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D approved with comments, and BCA approved the ST12 roof on 23 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec. Roof 3D still with SLKS/Kimly."
+"sum": "Roof 2D approved with comments, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec and Kimly answered P&T's comments on 28 Dec; Roof 3D still with SLKS/Kimly."
 },
 {
 "id": "56",
@@ -443,7 +443,7 @@
 "s": "ns"
 }
 ],
-"sum": "Still nothing submitted to KCL as PPVC DD/RD. SLKS sent B8S, B8Sx, B1 and B1x drawings on 23–24 Dec; C1 and C3P are also with Kimly."
+"sum": "First PPVC DD + RD went to KCL on 28 Dec: B8S (SHP-0143 / 0143A) and B8Sx (SHP-0144 / 0144A). B1, B1x, C1 and C3P are still with SLKS/Kimly."
 },
 {
 "id": "62",
@@ -567,7 +567,7 @@
 "s": "ns"
 }
 ],
-"sum": "Six units with KCL since 18 Dec, no reply yet. C2 and C3P-M DD were revised with M&E on 24 Dec but are not yet submitted."
+"sum": "All eight typical units are now with KCL: six since 18 Dec (no reply yet), and C2 (SHP-0141) and C3Px (SHP-0142) since 28 Dec."
 }
 ],
 "marks": [
@@ -705,16 +705,16 @@
 {
 "b": "60",
 "c": "typ:3",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "B8Sx DD + RD came from SLKS on 23 Dec; not yet submitted to KCL."
+"k": "chg",
+"to": "p",
+"n": "SHP-0144 / 0144A submitted on 28 Dec, named \"B8Sx\". No KCL reply yet."
 },
 {
 "b": "60",
 "c": "typ:4",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "B8S DD + RD came from SLKS on 23 Dec; not yet submitted to KCL."
+"k": "chg",
+"to": "p",
+"n": "SHP-0143 / 0143A submitted on 28 Dec. No KCL reply yet."
 },
 {
 "b": "60",
@@ -831,16 +831,16 @@
 {
 "b": "62",
 "c": "typ:1",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "KCL asked for the C2 penetration drawing to be revised (22 Dec); resubmitted as 0121A on 23 Dec. SLKS revised the C2 DD with M&E and resent the RD on 24 Dec. Not yet submitted to KCL."
+"k": "chg",
+"to": "p",
+"n": "SHP-0141 / 0141A submitted on 28 Dec, after the C2 DD was revised with M&E (24 Dec) and the penetration drawing resubmitted as MEP SHP-0121A (23 Dec). No KCL reply yet."
 },
 {
 "b": "62",
 "c": "typ:2",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "SLKS sent the C3Px DD with M&E services on 24 Dec, to match the 15 Dec rebar. Not yet submitted to KCL."
+"k": "chg",
+"to": "p",
+"n": "SHP-0142 / 0142A submitted on 28 Dec, named \"C3Px\". No KCL reply yet."
 }
 ],
 "entries": [
@@ -989,6 +989,14 @@
 "BCA approved ST12 (Blk 50, 52, 54 roof); notice of approval received, hard-copy drawings to follow."
 ],
 [
+"50,52,54",
+"",
+"12-28 16:04",
+"info",
+"TMT-096",
+"Kimly issued the BCA-approved ST12 roof drawings (Blk 50, 52, 54) for construction."
+],
+[
 "54",
 "r3",
 "12-09 16:59",
@@ -1043,6 +1051,14 @@
 "sub",
 "SHP-0122A",
 "Revision A of the Blk 54 LR & UR CBP submitted to P&T and KCL."
+],
+[
+"50,52,54",
+"",
+"12-28 10:32",
+"info",
+"SHP-0122",
+"Kimly sent P&T its responses to the comments on the Blk 54 LR & UR CBP; the same responses apply to Blk 50 and 52."
 ],
 [
 "50,52,54",
@@ -1319,6 +1335,22 @@
 [
 "56,58,60,62",
 "",
+"12-23 16:35",
+"info",
+"",
+"Erect Group passed on its PE's reply: the tie-back rebar anchorage length is OK with C40/50 concrete."
+],
+[
+"56,58,60,62",
+"",
+"12-28 08:27",
+"info",
+"",
+"Kimly asked Erect Group to resend the overall TC tie-back layout and updated TC1 layout sent on 24 Dec, as the link could not be opened."
+],
+[
+"56,58,60,62",
+"",
 "12-18 10:04",
 "info",
 "ST06",
@@ -1459,6 +1491,22 @@
 "slks",
 "",
 "SLKS sent the B8Sx DD and RD for Blk 60."
+],
+[
+"60",
+"typ:4",
+"12-28 18:39",
+"sub",
+"SHP-0143 / 0143A",
+"PPVC DD and RD for B8S submitted to KCL, the first Blk 60 PPVC submission."
+],
+[
+"60",
+"typ:3",
+"12-28 18:41",
+"sub",
+"SHP-0144 / 0144A",
+"PPVC DD and RD for B8Sx submitted to KCL."
 ],
 [
 "60",
@@ -1638,6 +1686,14 @@
 ],
 [
 "62",
+"typ:1",
+"12-28 17:23",
+"sub",
+"SHP-0141 / 0141A",
+"PPVC DD and RD for C2 submitted to KCL."
+],
+[
+"62",
 "typ:2",
 "12-15 00:10",
 "slks",
@@ -1651,6 +1707,14 @@
 "slks",
 "",
 "SLKS sent the updated C3Px DD with M&E services, to tally with the rebar. Not yet with KCL."
+],
+[
+"62",
+"typ:2",
+"12-28 17:53",
+"sub",
+"SHP-0142 / 0142A",
+"PPVC DD and RD for C3Px submitted to KCL."
 ],
 [
 "62",
@@ -1678,7 +1742,12 @@
 [
 "62",
 "Storeys covered",
-"The 18 Dec submission emails don't say whether the DD/RD cover Storey 1 or the TC6 tie-back modules. Check the PDFs before colouring those rows."
+"The 18 Dec and 28 Dec submission emails don't say whether the DD/RD cover Storey 1 or the TC6 tie-back modules. Check the PDFs before colouring those rows."
+],
+[
+"60",
+"Storeys covered",
+"The 28 Dec B8S and B8Sx submission emails don't say whether the DD/RD cover Storey 1 or the TC5 tie-back modules, or include the extra tie-back rebar and thicker bottom slab. Check the PDFs before colouring those rows."
 ],
 [
 "58",
