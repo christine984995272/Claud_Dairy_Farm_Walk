@@ -5,7 +5,7 @@ I3,INC,mm,2026-12-26,4.78,4.48,0.3,15,21,Work suspension,23,Within limits,,2026-
 I4,INC,mm,2026-12-26,11.76,12.04,-0.28,19,26,Work suspension,45,Within limits,,2026-12-22,INS-119
 I5,INC,mm,2026-12-26,26.74,26.44,0.3,33,44,Work suspension,61,Within limits,"Doubled since early Nov, up about 0.5 mm since 12 Dec. Table 6 gives its alert level as 31 mm.",2026-12-22,INS-119
 I6,INC,mm,2026-12-26,90.32,89.57,0.75,57,81,Work suspension,112,Over work suspension,Jumped from about 48 to 82 mm between 7 and 14 Nov. Flat at about 88 to 90 mm since late Nov.,2026-12-22,INS-119
-I7,INC,mm,2026-12-26,72.53,71.84,0.69,52,74,Work suspension,98,Over alert,"Up about 0.5 mm a week over the last four weeks, with 1.47 mm left to the limit. It rose by 0.69 mm between 22 and 26 Dec.",2026-12-22,INS-119
+I7,INC,mm,2026-12-26,68.52,67.86,0.66,52,74,Work suspension,93,Over alert,"From 26 Dec this is read at 1.0 m depth, as in revised report INS-119-R1. Earlier chart points were read at 0.5 m, so the drop on the chart is not real movement. At 1.0 m it rose by 0.66 mm between 22 and 26 Dec, with 5.48 mm left to the limit.",2026-12-22,INS-119-R1
 I8,INC,mm,2026-12-26,4.65,3.75,0.9,50,71,Work suspension,7,Within limits,Largest movement is sideways (B axis). The chart shows movement towards site.,2026-12-22,INS-119
 P01 dE,PRISM,mm,2026-12-15,-12.8,,,21,30,Work suspension,43,Terminated,,,INS-113
 P01 dN,PRISM,mm,2026-12-15,29.7,,,21,30,Work suspension,99,"Terminated, last over alert","Rose from 9 mm on 14 Nov to 29.7 mm on 15 Dec, 0.3 mm short of the limit. Then reported damaged by retaining wall works and stopped.",,INS-113
