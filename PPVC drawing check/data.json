@@ -1,8 +1,8 @@
 {
-"asAt": "2026-12-28",
-"lastEmail": "28 Dec 2026 19:17",
+"asAt": "2026-12-29",
+"lastEmail": "29 Dec 2026 19:17",
 "trackerDate": "18 Dec 2026",
-"headline": "Kimly sent KCL the first Blk 60 PPVC drawings (B8S and B8Sx) and the last two Blk 62 units (C2 and C3Px) on 28 Dec, so all eight Blk 62 typical units are now with KCL; no consultant replies on PPVC drawings came in.",
+"headline": "Kimly sent KCL the Blk 60 C1 and C5P PPVC drawings, the first Blk 62 Storey 1 drawings (A1S) and the Blk 56 PPVC staircase ST5 DD on 29 Dec; KCL replied on the tower crane tie-back reports with slab strengthening details (result not read), and there are still no replies on PPVC unit drawings.",
 "blocks": [
 {
 "id": "50",
@@ -82,7 +82,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. Roof 3D module drawings are back from SLKS (balance on 21 Dec) but not yet with KCL."
+"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. Roof 3D module drawings are back from SLKS but not yet with KCL; on 29 Dec the precast yard said its lower-roof mould is ready but it has no approved drawing."
 },
 {
 "id": "54",
@@ -120,7 +120,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D approved with comments, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec and Kimly answered P&T's comments on 28 Dec; Roof 3D still with SLKS/Kimly."
+"sum": "Roof 2D approved with comments, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec; Roof 3D still with SLKS/Kimly, and the precast yard said on 29 Dec it is ready to cast but has no approved drawing."
 },
 {
 "id": "56",
@@ -209,7 +209,7 @@
 "s": "ns"
 }
 ],
-"sum": "D2P and D2P-M (D2Px) Rev A DD + RD were resubmitted on 21 Dec and approved with comments on 22 Dec, so all four typical units are now approved. E2-M1 tie-back modules need extra rebar and a thicker bottom slab."
+"sum": "All four typical units are approved. The PPVC staircase ST5 DD (SHP-0148) went to KCL on 29 Dec, and KCL replied on the TC4 tie-back report with slab strengthening details (result not read)."
 },
 {
 "id": "58",
@@ -319,7 +319,7 @@
 "s": "ns"
 }
 ],
-"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). PWB approved with comments on 21 Dec. TC3 tie-back modules need extra rebar and a thicker bottom slab."
+"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). PWB approved with comments on 21 Dec. Revised L1 and typical storey CBP went to SLKS on 29 Dec, and KCL replied on the TC3 tie-back report (result not read)."
 },
 {
 "id": "60",
@@ -443,7 +443,7 @@
 "s": "ns"
 }
 ],
-"sum": "First PPVC DD + RD went to KCL on 28 Dec: B8S (SHP-0143 / 0143A) and B8Sx (SHP-0144 / 0144A). B1, B1x, C1 and C3P are still with SLKS/Kimly."
+"sum": "Four typical units are now with KCL: B8S and B8Sx since 28 Dec, and C1 (SHP-0145) and C5P (SHP-0146) since 29 Dec, no replies yet. B1, B1x and C3P are still with SLKS/Kimly."
 },
 {
 "id": "62",
@@ -567,7 +567,7 @@
 "s": "ns"
 }
 ],
-"sum": "All eight typical units are now with KCL: six since 18 Dec (no reply yet), and C2 (SHP-0141) and C3Px (SHP-0142) since 28 Dec."
+"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec."
 }
 ],
 "marks": [
@@ -590,7 +590,7 @@
 "c": "r3",
 "k": "watch",
 "t": "With SLKS/Kimly",
-"n": "Updated DD + RD on 18 Dec and the balance of the module drawings on 21 Dec came from SLKS; not yet submitted to KCL."
+"n": "Updated DD + RD on 18 Dec and the balance of the module drawings on 21 Dec came from SLKS; not yet submitted to KCL. On 29 Dec the precast yard said its mould is ready but it has no approved drawing."
 },
 {
 "b": "54",
@@ -604,7 +604,7 @@
 "c": "r3",
 "k": "watch",
 "t": "With SLKS/Kimly",
-"n": "SLKS revised the rebar and the 3D module on 16 Dec; the updated DD is still to come."
+"n": "SLKS revised the rebar and the 3D module on 16 Dec; the updated DD is still to come and nothing has gone to KCL. On 29 Dec the precast yard said its mould is ready but it has no approved drawing."
 },
 {
 "b": "56",
@@ -637,14 +637,14 @@
 "c": "t10:2:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "56",
 "c": "t5:2:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "58",
@@ -658,28 +658,28 @@
 "c": "t10:3:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "58",
 "c": "t10:4:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "58",
 "c": "t5:3:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "58",
 "c": "t5:4:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
@@ -690,17 +690,24 @@
 },
 {
 "b": "60",
+"c": "typ:1",
+"k": "chg",
+"to": "p",
+"n": "SHP-0145 / 0145A submitted on 29 Dec. No KCL reply yet."
+},
+{
+"b": "60",
+"c": "typ:2",
+"k": "chg",
+"to": "p",
+"n": "SHP-0146 / 0146A submitted on 29 Dec, after the C5P penetration drawing went to KCL on 21 Dec (MEP SHP-0129). No KCL reply yet."
+},
+{
+"b": "60",
 "c": "typ:7",
 "k": "watch",
 "t": "With SLKS/Kimly",
 "n": "B1x DD came from SLKS on 23 Dec; other M&E services still pending. Not yet submitted to KCL."
-},
-{
-"b": "60",
-"c": "typ:1",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "C1 DD + RD came from SLKS on 12 Dec; not yet submitted to KCL."
 },
 {
 "b": "60",
@@ -728,63 +735,63 @@
 "c": "t12:3:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t12:3:1",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t12:4:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t9:3:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t9:3:1",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t9:4:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t4:3:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t4:3:1",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "60",
 "c": "t4:4:0",
 "k": "watch",
 "t": "Tie-back rebar",
-"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014)."
+"n": "Extra rebar for the tower crane tie-back is needed here, and the adjacent PPVC bottom slab must be thickened for anchorage (Kimly to SLKS, 22–23 Dec). PE tie-back reports went to KCL on 23 Dec (STR-OTH-0014); KCL replied on 29 Dec with slab strengthening details for the cast-in-situ slab (result not read)."
 },
 {
 "b": "62",
@@ -1731,6 +1738,78 @@
 "sub",
 "SHP-0139",
 "L1 transfer plate CBP (Blk 62) submitted to KCL."
+],
+[
+"62",
+"",
+"12-29 09:19",
+"slks",
+"",
+"SLKS sent the A1S level 1 DD and RD for Blk 62."
+],
+[
+"60",
+"typ:1",
+"12-29 11:51",
+"sub",
+"SHP-0145 / 0145A",
+"PPVC DD and RD for C1 submitted to KCL."
+],
+[
+"60",
+"typ:2",
+"12-29 11:53",
+"sub",
+"SHP-0146 / 0146A",
+"PPVC DD and RD for C5P submitted to KCL."
+],
+[
+"62",
+"",
+"12-29 13:17",
+"sub",
+"SHP-0147 / 0147A",
+"PPVC DD and RD for A1S (level 1) submitted to KCL, the first Blk 62 Storey 1 submission."
+],
+[
+"56",
+"",
+"12-29 13:34",
+"sub",
+"SHP-0148",
+"PPVC staircase ST5 DD submitted to KCL."
+],
+[
+"56,58,60,62",
+"",
+"12-29 14:53",
+"info",
+"STR-OTH-0014",
+"KCL replied to the TC1, TC3, TC4, TC5 and TC6 tie-back PE reports with proposed slab strengthening details for the cast-in-situ slab, asking Kimly to comply with its comments; the result on the reply form could not be read."
+],
+[
+"56,58",
+"",
+"12-29 15:17",
+"slks",
+"TMT-098",
+"Kimly sent SLKS the revised Blk 56 & 58 L1 and typical storey CBP drawings, the roof precast and PPVC propping design, and ST7 (advance information)."
+],
+[
+"52,54",
+"",
+"12-29 16:42",
+"info",
+"",
+"The precast yard said its first lower-roof module mould is set up and ready to cast and the second will be ready by 2 Jan, but it has no consultant-approved drawing; it listed submissions on 9 and 16 Dec (Blk 54) and 16 Dec (Blk 52)."
+],
+[
+"60,62",
+"",
+"12-29 18:59",
+"rfi",
+"RFI-STR-0118A",
+"KCL has no objection to the proposed construction joint for the L1 transfer plate, after asking earlier that evening for the RFI to be updated properly."
 ]
 ],
 "verify": [
@@ -1745,9 +1824,14 @@
 "The 18 Dec and 28 Dec submission emails don't say whether the DD/RD cover Storey 1 or the TC6 tie-back modules. Check the PDFs before colouring those rows."
 ],
 [
+"62",
+"Storey 1 A1S",
+"SHP-0147 / 0147A (A1S level 1, 29 Dec) does not match a Blk 62 unit on the tracker by name. Decide which Storey 1 cell it belongs to before colouring."
+],
+[
 "60",
 "Storeys covered",
-"The 28 Dec B8S and B8Sx submission emails don't say whether the DD/RD cover Storey 1 or the TC5 tie-back modules, or include the extra tie-back rebar and thicker bottom slab. Check the PDFs before colouring those rows."
+"The 28 Dec B8S and B8Sx and 29 Dec C1 and C5P submission emails don't say whether the DD/RD cover Storey 1 or the TC5 tie-back modules, or include the extra tie-back rebar and thicker bottom slab. Check the PDFs before colouring those rows."
 ],
 [
 "58",
@@ -1766,8 +1850,18 @@
 ],
 [
 "56,58,60,62",
+"Tie-back reply",
+"KCL's 29 Dec reply to STR-OTH-0014 sent slab strengthening details for the cast-in-situ slab, but the email does not say approved or revise, and the result box on the reply form could not be read. Check the reply form."
+],
+[
+"56,58,60,62",
 "New ST06",
 "KCL sent new ST06 PPVC drawings on 18 Dec. Compare them with the drawings already approved."
+],
+[
+"52,54",
+"Roof 3D with KCL?",
+"The precast yard says it has no consultant-approved lower-roof module drawing and lists submissions on 9 and 16 Dec (Blk 54) and 16 Dec (Blk 52). The emails show those drawings going from SLKS to Kimly, with no submission to KCL found. Check whether the Roof 3D DD/RD have gone to KCL."
 ]
 ]
 }
