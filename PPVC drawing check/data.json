@@ -1,8 +1,8 @@
 {
-"asAt": "2026-12-29",
-"lastEmail": "29 Dec 2026 19:17",
+"asAt": "2026-12-30",
+"lastEmail": "30 Dec 2026 19:10",
 "trackerDate": "18 Dec 2026",
-"headline": "Kimly sent KCL the Blk 60 C1 and C5P PPVC drawings, the first Blk 62 Storey 1 drawings (A1S) and the Blk 56 PPVC staircase ST5 DD on 29 Dec; KCL replied on the tower crane tie-back reports with slab strengthening details (result not read), and there are still no replies on PPVC unit drawings.",
+"headline": "KCL approved with comments the Blk 54 lower-roof 3D module (SHP-0129), the Blk 54 precast ledge and the Blk 58 precast balcony on 30 Dec, and Kimly sent KCL the Blk 52 lower-roof 3D module (SHP-0149); there are still no replies on PPVC unit drawings.",
 "blocks": [
 {
 "id": "50",
@@ -42,7 +42,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T; Kimly answered P&T's comments on 28 Dec."
+"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec, and KCL sent the ST12 roof construction drawings on 30 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T; Kimly answered P&T's comments on 28 Dec."
 },
 {
 "id": "52",
@@ -82,7 +82,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. Roof 3D module drawings are back from SLKS but not yet with KCL; on 29 Dec the precast yard said its lower-roof mould is ready but it has no approved drawing."
+"sum": "The Roof 3D lower-roof module (SHP-0149) went to KCL on 30 Dec, no reply yet. Roof 2D parapet wall (SHP-0127) approved with comments on 21 Dec, and KCL sent the ST12 roof construction drawings on 30 Dec."
 },
 {
 "id": "54",
@@ -120,7 +120,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D approved with comments, and the BCA-approved ST12 roof drawings were issued for construction on 28 Dec. LR & UR CBP resubmitted as SHP-0122A on 23 Dec; Roof 3D still with SLKS/Kimly, and the precast yard said on 29 Dec it is ready to cast but has no approved drawing."
+"sum": "The Roof 3D lower-roof module (SHP-0129, sent 17 Dec) and the lower-roof precast ledge (SHP-0131) were approved with comments by KCL on 30 Dec, and the comments went to SLKS. Roof 2D is approved with comments; the LR & UR CBP Rev A (SHP-0122A) is still with P&T and KCL."
 },
 {
 "id": "56",
@@ -209,7 +209,7 @@
 "s": "ns"
 }
 ],
-"sum": "All four typical units are approved. The PPVC staircase ST5 DD (SHP-0148) went to KCL on 29 Dec, and KCL replied on the TC4 tie-back report with slab strengthening details (result not read)."
+"sum": "All four typical units are approved, and the PPVC staircase ST5 DD (SHP-0148) has been with KCL since 29 Dec. The result of KCL's 29 Dec TC4 tie-back reply was not read, and KCL sent a preliminary ST14 roof sketch for Blk 56 to 62 on 30 Dec."
 },
 {
 "id": "58",
@@ -319,7 +319,7 @@
 "s": "ns"
 }
 ],
-"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). PWB approved with comments on 21 Dec. Revised L1 and typical storey CBP went to SLKS on 29 Dec, and KCL replied on the TC3 tie-back report (result not read)."
+"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). The B8S & B8S(x) precast balcony Rev A (SHP-0108A) was approved with comments on 30 Dec and the PWB on 21 Dec; the result of KCL's 29 Dec TC3 tie-back reply was not read."
 },
 {
 "id": "60",
@@ -443,7 +443,7 @@
 "s": "ns"
 }
 ],
-"sum": "Four typical units are now with KCL: B8S and B8Sx since 28 Dec, and C1 (SHP-0145) and C5P (SHP-0146) since 29 Dec, no replies yet. B1, B1x and C3P are still with SLKS/Kimly."
+"sum": "Four typical units are with KCL (B8S and B8Sx since 28 Dec, C1 and C5P since 29 Dec), no replies yet; on 30 Dec SLKS superseded its B8S M1 and B8Sx M1x NSW drawings. B1, B1x (formal RD from SLKS on 30 Dec) and C3P are still with SLKS/Kimly."
 },
 {
 "id": "62",
@@ -588,23 +588,23 @@
 {
 "b": "52",
 "c": "r3",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "Updated DD + RD on 18 Dec and the balance of the module drawings on 21 Dec came from SLKS; not yet submitted to KCL. On 29 Dec the precast yard said its mould is ready but it has no approved drawing."
+"k": "chg",
+"to": "p",
+"n": "Lower-roof precast 3D module SHP-0149 submitted to KCL on 30 Dec. No KCL reply yet. On 29 Dec the precast yard said its mould is ready but it has no approved drawing."
 },
 {
 "b": "54",
 "c": "r2",
 "k": "chg",
 "to": "d",
-"n": "SHP-0120 approved with comments on 10 Dec, and BCA approved the ST12 roof on 23 Dec."
+"n": "SHP-0120 approved with comments on 10 Dec, and BCA approved the ST12 roof on 23 Dec. The lower-roof precast ledge (SHP-0131) was also approved with comments on 30 Dec."
 },
 {
 "b": "54",
 "c": "r3",
-"k": "watch",
-"t": "With SLKS/Kimly",
-"n": "SLKS revised the rebar and the 3D module on 16 Dec; the updated DD is still to come and nothing has gone to KCL. On 29 Dec the precast yard said its mould is ready but it has no approved drawing."
+"k": "chg",
+"to": "d",
+"n": "Lower-roof precast 3D module SHP-0129 (submitted 17 Dec) approved with comments by KCL on 30 Dec; comments passed to SLKS. Check that it covers the rebar drawings too."
 },
 {
 "b": "56",
@@ -707,21 +707,21 @@
 "c": "typ:7",
 "k": "watch",
 "t": "With SLKS/Kimly",
-"n": "B1x DD came from SLKS on 23 Dec; other M&E services still pending. Not yet submitted to KCL."
+"n": "B1x DD came from SLKS on 23 Dec and the formal RD on 30 Dec; other M&E services still pending. Not yet submitted to KCL."
 },
 {
 "b": "60",
 "c": "typ:3",
 "k": "chg",
 "to": "p",
-"n": "SHP-0144 / 0144A submitted on 28 Dec, named \"B8Sx\". No KCL reply yet."
+"n": "SHP-0144 / 0144A submitted on 28 Dec, named \"B8Sx\". No KCL reply yet. On 30 Dec SLKS sent an updated M1x NSW drawing to supersede its earlier set."
 },
 {
 "b": "60",
 "c": "typ:4",
 "k": "chg",
 "to": "p",
-"n": "SHP-0143 / 0143A submitted on 28 Dec. No KCL reply yet."
+"n": "SHP-0143 / 0143A submitted on 28 Dec. No KCL reply yet. On 30 Dec SLKS sent an updated M1 NSW drawing to supersede its earlier set."
 },
 {
 "b": "60",
@@ -1810,6 +1810,110 @@
 "rfi",
 "RFI-STR-0118A",
 "KCL has no objection to the proposed construction joint for the L1 transfer plate, after asking earlier that evening for the RFI to be updated properly."
+],
+[
+"54",
+"r3",
+"12-17 17:40",
+"sub",
+"SHP-0129",
+"Lower-roof precast 3D module for Blk 54 submitted to KCL (found in the 30 Dec reply thread)."
+],
+[
+"54",
+"",
+"12-17 14:55",
+"sub",
+"SHP-0131",
+"Lower-roof precast ledge for Blk 54 submitted to KCL (found in the 30 Dec reply thread)."
+],
+[
+"60",
+"typ:7",
+"12-30 00:40",
+"slks",
+"",
+"SLKS sent its formal B1x rebar drawings (RD) for Blk 60; the unit is still pending M&E services."
+],
+[
+"54",
+"r3",
+"12-30 09:07",
+"ok",
+"SHP-0129",
+"KCL approved the Blk 54 lower-roof precast 3D module with comments."
+],
+[
+"54",
+"r3",
+"12-30 09:32",
+"slks",
+"",
+"Kimly sent SLKS the KCL comments on the Blk 54 lower-roof 3D module for action."
+],
+[
+"52",
+"r3",
+"12-30 09:59",
+"sub",
+"SHP-0149",
+"Lower-roof precast 3D module for Blk 52 submitted to KCL."
+],
+[
+"58",
+"",
+"12-30 15:07",
+"ok",
+"SHP-0108A",
+"KCL approved the Blk 58 precast balcony for B8S & B8S(x) Rev A with comments."
+],
+[
+"54",
+"",
+"12-30 16:00",
+"ok",
+"SHP-0131",
+"KCL approved the Blk 54 lower-roof precast ledge with comments."
+],
+[
+"50,52,54",
+"",
+"12-30 16:23",
+"info",
+"ST12",
+"KCL sent the ST12 construction drawings for the Blk 50, 52, 54 roof; hard copies to be handed over at the next regular meeting."
+],
+[
+"60",
+"typ:4",
+"12-30 16:34",
+"slks",
+"",
+"SLKS sent an updated B8S M1 NSW drawing for Blk 60 to supersede its earlier set, after SHP-0143 went to KCL."
+],
+[
+"60",
+"typ:3",
+"12-30 16:39",
+"slks",
+"",
+"SLKS sent an updated B8Sx M1x NSW drawing for Blk 60 to supersede its earlier set, after SHP-0144 went to KCL."
+],
+[
+"54,58",
+"",
+"12-30 17:19",
+"slks",
+"",
+"Kimly sent SLKS the KCL comments on the Blk 58 precast balcony and the Blk 54 lower-roof precast ledge for action."
+],
+[
+"56,58,60,62",
+"",
+"12-30 19:07",
+"info",
+"ST14",
+"KCL sent a preliminary ST14 roof sketch for Blk 56, 58, 60 and 62 for Kimly to confirm and comment on, and asked Kimly to mark the lower and upper roof levels."
 ]
 ],
 "verify": [
@@ -1859,9 +1963,24 @@
 "KCL sent new ST06 PPVC drawings on 18 Dec. Compare them with the drawings already approved."
 ],
 [
-"52,54",
-"Roof 3D with KCL?",
-"The precast yard says it has no consultant-approved lower-roof module drawing and lists submissions on 9 and 16 Dec (Blk 54) and 16 Dec (Blk 52). The emails show those drawings going from SLKS to Kimly, with no submission to KCL found. Check whether the Roof 3D DD/RD have gone to KCL."
+"54",
+"Roof 3D scope",
+"SHP-0129 (Blk 54 lower-roof 3D module) went to KCL as one submission and was approved with comments on 30 Dec. Check that it covers the rebar drawings as well before colouring Roof 3D green."
+],
+[
+"54",
+"Precast ledge",
+"SHP-0131 (Blk 54 lower-roof precast ledge) was approved with comments on 30 Dec. Decide whether your tracker counts it under Roof 2D."
+],
+[
+"60",
+"B8S/B8Sx superseded",
+"On 30 Dec SLKS sent updated B8S M1 and B8Sx M1x NSW drawings to supersede the sets behind SHP-0143/0144, which went to KCL on 28 Dec. M1 and M1x are also TC5 tie-back modules on the tracker. Check whether a revised set must go to KCL."
+],
+[
+"56,58,60,62",
+"ST14 roof sketch",
+"KCL asked on 30 Dec for Kimly to confirm its preliminary ST14 roof sketch for Blk 56 to 62, answer the highlighted questions and mark the lower and upper roof levels."
 ]
 ]
 }
