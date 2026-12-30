@@ -1,70 +1,70 @@
 instrument,grp,unit,reading_date,value,previous,change,alert,limit,limit_name,pct_of_limit,status,note,previous_date,report
 I1,INC,mm,2026-12-15,13.4,,,15,21,Work suspension,64,Terminated,Stopped on client instruction. Last reading from INS-113.,,INS-113
-I2,INC,mm,2026-12-26,8.15,8.62,-0.47,15,21,Work suspension,39,Within limits,,2026-12-22,INS-119
-I3,INC,mm,2026-12-26,4.78,4.48,0.3,15,21,Work suspension,23,Within limits,,2026-12-22,INS-119
-I4,INC,mm,2026-12-26,11.76,12.04,-0.28,19,26,Work suspension,45,Within limits,,2026-12-22,INS-119
-I5,INC,mm,2026-12-26,26.74,26.44,0.3,33,44,Work suspension,61,Within limits,"Doubled since early Nov, up about 0.5 mm since 12 Dec. Table 6 gives its alert level as 31 mm.",2026-12-22,INS-119
-I6,INC,mm,2026-12-26,90.32,89.57,0.75,57,81,Work suspension,112,Over work suspension,Jumped from about 48 to 82 mm between 7 and 14 Nov. Flat at about 88 to 90 mm since late Nov.,2026-12-22,INS-119
-I7,INC,mm,2026-12-26,68.52,67.86,0.66,52,74,Work suspension,93,Over alert,"From 26 Dec this is read at 1.0 m depth, as in revised report INS-119-R1. Earlier chart points were read at 0.5 m, so the drop on the chart is not real movement. At 1.0 m it rose by 0.66 mm between 22 and 26 Dec, with 5.48 mm left to the limit.",2026-12-22,INS-119-R1
-I8,INC,mm,2026-12-26,4.65,3.75,0.9,50,71,Work suspension,7,Within limits,Largest movement is sideways (B axis). The chart shows movement towards site.,2026-12-22,INS-119
+I2,INC,mm,2026-12-29,8.77,8.15,0.62,15,21,Work suspension,42,Within limits,,2026-12-26,INS-120
+I3,INC,mm,2026-12-29,4.61,4.78,-0.17,15,21,Work suspension,22,Within limits,,2026-12-26,INS-120
+I4,INC,mm,2026-12-29,11.99,11.76,0.23,19,26,Work suspension,46,Within limits,,2026-12-26,INS-120
+I5,INC,mm,2026-12-29,26.94,26.74,0.2,33,44,Work suspension,61,Within limits,"Doubled since early Nov, up about 0.7 mm since 12 Dec. Table 6 gives its alert level as 31 mm.",2026-12-26,INS-120
+I6,INC,mm,2026-12-29,90.56,90.32,0.24,57,81,Work suspension,112,Over work suspension,"Jumped from about 48 to 82 mm between 7 and 14 Nov. Between about 88 and 91 mm since late Nov, and up about 1.5 mm since 19 Dec.",2026-12-26,INS-120
+I7,INC,mm,2026-12-29,68.97,68.52,0.45,52,74,Work suspension,93,Over alert,"Read at 1.0 m depth since 26 Dec and at 0.5 m before that, so the drop on the chart is not real movement; 5.03 mm is left to the limit. At 0.5 m it rose by about 0.55 mm a week over the last four weeks, and at 1.0 m by 0.45 mm between 26 and 29 Dec.",2026-12-26,INS-120
+I8,INC,mm,2026-12-29,4.63,4.65,-0.02,50,71,Work suspension,7,Within limits,Largest movement is sideways (B axis). The chart shows movement towards site.,2026-12-26,INS-120
 P01 dE,PRISM,mm,2026-12-15,-12.8,,,21,30,Work suspension,43,Terminated,,,INS-113
 P01 dN,PRISM,mm,2026-12-15,29.7,,,21,30,Work suspension,99,"Terminated, last over alert","Rose from 9 mm on 14 Nov to 29.7 mm on 15 Dec, 0.3 mm short of the limit. Then reported damaged by retaining wall works and stopped.",,INS-113
 P01 dRL,PRISM,mm,2026-12-15,0.7,,,21,30,Work suspension,2,Terminated,,,INS-113
-P02 dE,PRISM,mm,2026-12-26,7.6,7.5,0.1,52,74,Work suspension,10,Within limits,,2026-12-22,INS-119
-P02 dN,PRISM,mm,2026-12-26,0.1,-0.3,0.4,52,74,Work suspension,0,Within limits,,2026-12-22,INS-119
-P02 dRL,PRISM,mm,2026-12-26,1.4,2.1,-0.7,52,74,Work suspension,2,Within limits,,2026-12-22,INS-119
+P02 dE,PRISM,mm,2026-12-29,7.5,7.6,-0.1,52,74,Work suspension,10,Within limits,,2026-12-26,INS-120
+P02 dN,PRISM,mm,2026-12-29,-0.2,0.1,-0.3,52,74,Work suspension,0,Within limits,,2026-12-26,INS-120
+P02 dRL,PRISM,mm,2026-12-29,1.2,1.4,-0.2,52,74,Work suspension,2,Within limits,,2026-12-26,INS-120
 W1,WATER,m,2026-12-15,-0.39,,,2,3,Pre-determined,13,Terminated,Stopped on client instruction.,,INS-113
-W2,WATER,m,2026-12-26,-0.57,-0.61,0.04,2,3,Pre-determined,19,Within limits,,2026-12-22,INS-119
-W3,WATER,m,2026-12-26,0.01,-0.03,0.04,2,3,Pre-determined,0,Within limits,,2026-12-22,INS-119
-W4,WATER,m,2026-12-26,0.05,0.01,0.04,2,3,Pre-determined,2,Within limits,Table 5A says 25.29 m RL but Appendix A says 25.35 m RL.,2026-12-22,INS-119
-W5,WATER,m,2026-12-26,-1.01,-1.07,0.06,2,3,Pre-determined,34,Within limits,,2026-12-22,INS-119
-W6,WATER,m,2026-12-26,-0.84,-0.87,0.03,2,3,Pre-determined,28,Within limits,,2026-12-22,INS-119
-W7,WATER,m,2026-12-26,-1.63,-1.6,-0.03,2,3,Pre-determined,54,Within limits,,2026-12-22,INS-119
-W8,WATER,m,2026-12-26,-1.79,-1.75,-0.04,2,3,Pre-determined,60,Within limits,,2026-12-22,INS-119
-GSM1,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM2,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM3,GSM,mm,2026-12-26,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM4,GSM,mm,2026-12-26,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM5,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM6,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM7,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM8,GSM,mm,2026-12-26,1,2,-1,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM9,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM10,GSM,mm,2026-12-26,-2,-2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM11,GSM,mm,2026-12-26,-1,0,-1,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM12,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM13,GSM,mm,2026-12-26,-1,0,-1,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM14,GSM,mm,2026-12-26,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM15,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM16,GSM,mm,2026-12-26,-3,-4,1,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM17,GSM,mm,2026-12-26,-3,-3,0,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM18,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,Reached 18 mm of settlement on 23 May and has since recovered.,2026-12-22,INS-119
-GSM19,GSM,mm,2026-12-26,-4,-4,0,18,25,Pre-determined,16,Within limits,,2026-12-22,INS-119
-GSM20,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM21,GSM,mm,2026-12-26,3,4,-1,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM22,GSM,mm,2026-12-26,3,4,-1,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM23,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM24,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM25,GSM,mm,2026-12-26,2,3,-1,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM26,GSM,mm,2026-12-26,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM27,GSM,mm,2026-12-26,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM28,GSM,mm,2026-12-26,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM29,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM30,GSM,mm,2026-12-26,4,4,0,18,25,Pre-determined,16,Within limits,,2026-12-22,INS-119
-GSM31,GSM,mm,2026-12-26,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM32,GSM,mm,2026-12-26,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-22,INS-119
-GSM33A,GSM,mm,2026-12-26,0,1,-1,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM34,GSM,mm,2026-12-26,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-GSM35,GSM,mm,2026-12-26,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM36,GSM,mm,2026-12-26,2,1,1,18,25,Pre-determined,8,Within limits,,2026-12-22,INS-119
-GSM37,GSM,mm,2026-12-26,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-22,INS-119
-GSM38,GSM,mm,2026-12-26,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-22,INS-119
-BSM1,BSM,mm,2026-12-26,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-22,INS-119
-BSM2,BSM,mm,2026-12-26,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-22,INS-119
-BSM3,BSM,mm,2026-12-26,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-22,INS-119
-BSM4,BSM,mm,2026-12-26,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-22,INS-119
-TP1,TILT,min,2026-12-26,0.21,0.21,0,4.99,6.88,Work suspension,3,Within limits,,2026-12-22,INS-119
-TP2,TILT,min,2026-12-26,-0.21,-0.21,0,4.99,6.88,Work suspension,3,Within limits,,2026-12-22,INS-119
-TP3,TILT,min,2026-12-26,-0.14,-0.14,0,4.99,6.88,Work suspension,2,Within limits,,2026-12-22,INS-119
-TP4,TILT,min,2026-12-26,0.07,-0.14,0.21,4.99,6.88,Work suspension,1,Within limits,,2026-12-22,INS-119
-V2,VIB,mm/s,2026-12-23,1.17,0.54,0.63,,3,Vibration limit,39,Within limits,"Highest reading in the period, on 23 Dec.",2026-12-21,INS-119
+W2,WATER,m,2026-12-29,-0.64,-0.57,-0.07,2,3,Pre-determined,21,Within limits,,2026-12-26,INS-120
+W3,WATER,m,2026-12-29,-0.06,0.01,-0.07,2,3,Pre-determined,2,Within limits,,2026-12-26,INS-120
+W4,WATER,m,2026-12-29,-0.02,0.05,-0.07,2,3,Pre-determined,1,Within limits,Table 5A says 25.22 m RL but Appendix A says 25.28 m RL.,2026-12-26,INS-120
+W5,WATER,m,2026-12-29,-1.08,-1.01,-0.07,2,3,Pre-determined,36,Within limits,,2026-12-26,INS-120
+W6,WATER,m,2026-12-29,-0.85,-0.84,-0.01,2,3,Pre-determined,28,Within limits,,2026-12-26,INS-120
+W7,WATER,m,2026-12-29,-1.56,-1.63,0.07,2,3,Pre-determined,52,Within limits,,2026-12-26,INS-120
+W8,WATER,m,2026-12-29,-1.71,-1.79,0.08,2,3,Pre-determined,57,Within limits,,2026-12-26,INS-120
+GSM1,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM2,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM3,GSM,mm,2026-12-29,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM4,GSM,mm,2026-12-29,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM5,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM6,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM7,GSM,mm,2026-12-29,3,2,1,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM8,GSM,mm,2026-12-29,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM9,GSM,mm,2026-12-29,3,2,1,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM10,GSM,mm,2026-12-29,-2,-2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM11,GSM,mm,2026-12-29,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM12,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM13,GSM,mm,2026-12-29,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM14,GSM,mm,2026-12-29,2,1,1,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM15,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM16,GSM,mm,2026-12-29,-3,-3,0,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM17,GSM,mm,2026-12-29,-2,-3,1,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM18,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,Reached 18 mm of settlement on 23 May and has since recovered.,2026-12-26,INS-120
+GSM19,GSM,mm,2026-12-29,-4,-4,0,18,25,Pre-determined,16,Within limits,,2026-12-26,INS-120
+GSM20,GSM,mm,2026-12-29,0,0,0,18,25,Pre-determined,0,Within limits,,2026-12-26,INS-120
+GSM21,GSM,mm,2026-12-29,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM22,GSM,mm,2026-12-29,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM23,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM24,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM25,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM26,GSM,mm,2026-12-29,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM27,GSM,mm,2026-12-29,2,3,-1,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM28,GSM,mm,2026-12-29,1,1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM29,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM30,GSM,mm,2026-12-29,4,4,0,18,25,Pre-determined,16,Within limits,,2026-12-26,INS-120
+GSM31,GSM,mm,2026-12-29,3,3,0,18,25,Pre-determined,12,Within limits,,2026-12-26,INS-120
+GSM32,GSM,mm,2026-12-29,4,3,1,18,25,Pre-determined,16,Within limits,,2026-12-26,INS-120
+GSM33A,GSM,mm,2026-12-29,1,0,1,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM34,GSM,mm,2026-12-29,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM35,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM36,GSM,mm,2026-12-29,2,2,0,18,25,Pre-determined,8,Within limits,,2026-12-26,INS-120
+GSM37,GSM,mm,2026-12-29,1,0,1,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+GSM38,GSM,mm,2026-12-29,-1,-1,0,18,25,Pre-determined,4,Within limits,,2026-12-26,INS-120
+BSM1,BSM,mm,2026-12-29,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-26,INS-120
+BSM2,BSM,mm,2026-12-29,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-26,INS-120
+BSM3,BSM,mm,2026-12-29,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-26,INS-120
+BSM4,BSM,mm,2026-12-29,1,1,0,7,10,Work suspension,10,Within limits,,2026-12-26,INS-120
+TP1,TILT,min,2026-12-29,0.21,0.21,0,4.99,6.88,Work suspension,3,Within limits,,2026-12-26,INS-120
+TP2,TILT,min,2026-12-29,-0.28,-0.21,-0.07,4.99,6.88,Work suspension,4,Within limits,,2026-12-26,INS-120
+TP3,TILT,min,2026-12-29,0.07,-0.14,0.21,4.99,6.88,Work suspension,1,Within limits,,2026-12-26,INS-120
+TP4,TILT,min,2026-12-29,0.14,0.07,0.07,4.99,6.88,Work suspension,2,Within limits,,2026-12-26,INS-120
+V2,VIB,mm/s,2026-12-28,0.55,1.17,-0.62,,3,Vibration limit,18,Within limits,"Highest reading in the period, on 28 Dec.",2026-12-23,INS-120
