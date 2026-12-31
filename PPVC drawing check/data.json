@@ -1,8 +1,8 @@
 {
-"asAt": "2026-12-30",
-"lastEmail": "30 Dec 2026 19:10",
+"asAt": "2026-12-31",
+"lastEmail": "31 Dec 2026 18:36",
 "trackerDate": "18 Dec 2026",
-"headline": "KCL approved with comments the Blk 54 lower-roof 3D module (SHP-0129), the Blk 54 precast ledge and the Blk 58 precast balcony on 30 Dec, and Kimly sent KCL the Blk 52 lower-roof 3D module (SHP-0149); there are still no replies on PPVC unit drawings.",
+"headline": "On 31 Dec KCL approved with comments the precast staircase flights (SHP-0126, Blk 58 & 62, subject to architect approval) and the staircase-shelter precast door panels (SHP-0130, Blk 58 to 62), Kimly resubmitted the Blk 60 B8S and B8Sx DD, and SLKS sent updated Blk 62 B8S and C3Px drawings that supersede sets already with KCL; there are still no KCL replies on PPVC unit drawings.",
 "blocks": [
 {
 "id": "50",
@@ -209,7 +209,7 @@
 "s": "ns"
 }
 ],
-"sum": "All four typical units are approved, and the PPVC staircase ST5 DD (SHP-0148) has been with KCL since 29 Dec. The result of KCL's 29 Dec TC4 tie-back reply was not read, and KCL sent a preliminary ST14 roof sketch for Blk 56 to 62 on 30 Dec."
+"sum": "All four typical units are approved, and the PPVC staircase ST5 DD (SHP-0148) has been with KCL since 29 Dec. On 31 Dec Kimly submitted the 5THS2 and 5THS4 household shelter DD Rev A and RD; the result of KCL's 29 Dec TC4 tie-back reply was not read."
 },
 {
 "id": "58",
@@ -319,7 +319,7 @@
 "s": "ns"
 }
 ],
-"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). The B8S & B8S(x) precast balcony Rev A (SHP-0108A) was approved with comments on 30 Dec and the PWB on 21 Dec; the result of KCL's 29 Dec TC3 tie-back reply was not read."
+"sum": "First Storey 1 PPVC drawing went to KCL on 23 Dec (SHP-0106D, B8Sx L1 RD). KCL approved with comments the precast balcony (30 Dec), the SS-01 staircase flight (subject to architect approval) and the shelter door panels (31 Dec); the result of KCL's 29 Dec TC3 tie-back reply was not read."
 },
 {
 "id": "60",
@@ -443,7 +443,7 @@
 "s": "ns"
 }
 ],
-"sum": "Four typical units are with KCL (B8S and B8Sx since 28 Dec, C1 and C5P since 29 Dec), no replies yet; on 30 Dec SLKS superseded its B8S M1 and B8Sx M1x NSW drawings. B1, B1x (formal RD from SLKS on 30 Dec) and C3P are still with SLKS/Kimly."
+"sum": "Four typical units are with KCL (B8S and B8Sx, DD resubmitted on 31 Dec; C1 and C5P since 29 Dec), no replies yet. On 31 Dec SLKS sent the C2x DD/RD, an updated C3P DD and the A1Sx level 1 DD/RD; B1, B1x, C3P and C2x are still with SLKS/Kimly."
 },
 {
 "id": "62",
@@ -567,7 +567,7 @@
 "s": "ns"
 }
 ],
-"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec."
+"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet; on 31 Dec SLKS sent an updated B8S DD/RD and C3Px DD to supersede sets already submitted. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec."
 }
 ],
 "marks": [
@@ -714,21 +714,28 @@
 "c": "typ:3",
 "k": "chg",
 "to": "p",
-"n": "SHP-0144 / 0144A submitted on 28 Dec, named \"B8Sx\". No KCL reply yet. On 30 Dec SLKS sent an updated M1x NSW drawing to supersede its earlier set."
+"n": "SHP-0144 / 0144A submitted on 28 Dec, named \"B8Sx\"; on 31 Dec Kimly resubmitted an updated DD after SLKS updated the M1x NSW drawing. No KCL reply yet."
 },
 {
 "b": "60",
 "c": "typ:4",
 "k": "chg",
 "to": "p",
-"n": "SHP-0143 / 0143A submitted on 28 Dec. No KCL reply yet. On 30 Dec SLKS sent an updated M1 NSW drawing to supersede its earlier set."
+"n": "SHP-0143 / 0143A submitted on 28 Dec; on 31 Dec Kimly resubmitted an updated DD after SLKS updated the M1 NSW drawing. No KCL reply yet."
 },
 {
 "b": "60",
 "c": "typ:5",
 "k": "watch",
 "t": "With SLKS/Kimly",
-"n": "C3P rebar came from SLKS on 15 Dec and its penetration drawing was approved with comments on 22 Dec; DD/RD not yet submitted to KCL."
+"n": "C3P rebar came from SLKS on 15 Dec, its penetration drawing was approved with comments on 22 Dec, and the updated DD with M&E and keyholes came on 31 Dec; DD/RD not yet submitted to KCL."
+},
+{
+"b": "60",
+"c": "typ:6",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "SLKS sent the C2x DD and RD (Rev 0) on 31 Dec. Not yet submitted to KCL."
 },
 {
 "b": "60",
@@ -812,7 +819,7 @@
 "c": "typ:4",
 "k": "chg",
 "to": "p",
-"n": "SHP-0133 / 0133A submitted on 18 Dec. No KCL reply yet."
+"n": "SHP-0133 / 0133A submitted on 18 Dec. No KCL reply yet. On 31 Dec SLKS sent an updated DD and RD (level 2 opening added) to supersede the earlier set; not yet sent to KCL."
 },
 {
 "b": "62",
@@ -847,7 +854,7 @@
 "c": "typ:2",
 "k": "chg",
 "to": "p",
-"n": "SHP-0142 / 0142A submitted on 28 Dec, named \"C3Px\". No KCL reply yet."
+"n": "SHP-0142 / 0142A submitted on 28 Dec, named \"C3Px\". No KCL reply yet. On 31 Dec SLKS sent an updated DD (new pipe sizes) to supersede the earlier one; not yet sent to KCL."
 }
 ],
 "entries": [
@@ -1914,6 +1921,150 @@
 "info",
 "ST14",
 "KCL sent a preliminary ST14 roof sketch for Blk 56, 58, 60 and 62 for Kimly to confirm and comment on, and asked Kimly to mark the lower and upper roof levels."
+],
+[
+"58,60,62",
+"",
+"12-17 10:38",
+"sub",
+"SHP-0130",
+"Precast door panels for the staircase shelters SS-01, SS-02 and SS-03 (Blk 58, 60, 62) submitted to KCL (found in the 31 Dec reply thread)."
+],
+[
+"50,52,54",
+"",
+"12-30 19:40",
+"info",
+"",
+"Kimly asked CSTECH whether back-propping is needed for the cast-in-situ top-up slab above the PPVC top slab at the lower roof."
+],
+[
+"56",
+"",
+"12-31 08:36",
+"sub",
+"SHP-0049A / 0049B",
+"Precast household shelter 5THS2 DD Rev A and RD submitted to P&T and KCL."
+],
+[
+"56",
+"",
+"12-31 08:42",
+"sub",
+"SHP-0051A / 0051B",
+"Precast household shelter 5THS4 DD Rev A and RD submitted to KCL."
+],
+[
+"60",
+"typ:6",
+"12-31 09:22",
+"slks",
+"",
+"SLKS sent the C2x DD (Rev 0) for Blk 60. Not yet with KCL."
+],
+[
+"50,52,54,56,58,60,62",
+"",
+"12-31 09:38",
+"sub",
+"SHP-0061B",
+"PHS plank rebar drawings for the lower roof (four plank types) submitted to KCL and P&T; the email does not name the blocks."
+],
+[
+"62",
+"",
+"12-31 10:09",
+"slks",
+"",
+"Kimly M&E moved a penetration on the A1S level 1 DD for Blk 62 to suit the aircon drain pipe, after SHP-0147 went to KCL."
+],
+[
+"62",
+"typ:2",
+"12-31 10:18",
+"slks",
+"",
+"Kimly M&E sent SLKS updated basin waste and WC pipe sizes for C3Px."
+],
+[
+"60",
+"typ:4",
+"12-31 10:44",
+"sub",
+"SHP-0143",
+"Updated PPVC DD for B8S resubmitted to KCL, replacing the 28 Dec version."
+],
+[
+"60",
+"typ:3",
+"12-31 11:05",
+"sub",
+"SHP-0144",
+"Updated PPVC DD for B8Sx resubmitted to KCL, replacing the 28 Dec version."
+],
+[
+"60",
+"typ:6",
+"12-31 14:16",
+"slks",
+"",
+"SLKS sent its formal C2x rebar drawings (RD, Rev 0) for Blk 60. Not yet with KCL."
+],
+[
+"58,62",
+"",
+"12-31 14:29",
+"ok",
+"SHP-0126",
+"KCL approved the precast staircase flights SS-01 (Blk 58) and SS-03 (Blk 62) with comments, subject to architect approval because of discrepancies it highlighted."
+],
+[
+"60",
+"",
+"12-31 14:59",
+"slks",
+"",
+"SLKS sent its formal A1Sx level 1 DD and RD for Blk 60, with M&E services, WSO and PSI captured."
+],
+[
+"58,60,62",
+"",
+"12-31 15:12",
+"ok",
+"SHP-0130",
+"KCL approved the staircase-shelter precast door panels (Blk 58, 60, 62) with comments."
+],
+[
+"60,62",
+"",
+"12-31 15:58",
+"info",
+"ST10",
+"KCL said BCA issued a written direction on ST10 (Blk 60, 62 L1 transfer plate & partial E-deck) on 23 Dec; KCL updated ST10, still subject to BCA approval."
+],
+[
+"60",
+"typ:5",
+"12-31 16:13",
+"slks",
+"",
+"SLKS sent the updated C3P DD with M&E services and keyholes, matching its 15 Dec rebar drawings. Not yet with KCL."
+],
+[
+"62",
+"typ:2",
+"12-31 18:16",
+"slks",
+"",
+"SLKS sent an updated C3Px DD with the new pipe sizes, to supersede the earlier DD; SHP-0142 is already with KCL."
+],
+[
+"62",
+"typ:4",
+"12-31 18:36",
+"slks",
+"",
+"SLKS sent an updated B8S DD and RD with an added level 2 opening (M&E comment), to supersede the earlier set; SHP-0133 is already with KCL."
 ]
 ],
 "verify": [
@@ -1930,7 +2081,7 @@
 [
 "62",
 "Storey 1 A1S",
-"SHP-0147 / 0147A (A1S level 1, 29 Dec) does not match a Blk 62 unit on the tracker by name. Decide which Storey 1 cell it belongs to before colouring."
+"SHP-0147 / 0147A (A1S level 1, 29 Dec) does not match a Blk 62 unit on the tracker by name. Decide which Storey 1 cell it belongs to before colouring. On 31 Dec Kimly M&E moved a penetration on the A1S DD; check whether SHP-0147 needs a revision."
 ],
 [
 "60",
@@ -1975,12 +2126,37 @@
 [
 "60",
 "B8S/B8Sx superseded",
-"On 30 Dec SLKS sent updated B8S M1 and B8Sx M1x NSW drawings to supersede the sets behind SHP-0143/0144, which went to KCL on 28 Dec. M1 and M1x are also TC5 tie-back modules on the tracker. Check whether a revised set must go to KCL."
+"On 30 Dec SLKS updated the B8S M1 and B8Sx M1x NSW drawings, and on 31 Dec Kimly resubmitted the DD (SHP-0143, SHP-0144) to KCL in place of the 28 Dec version. The emails do not mention the RD (0143A / 0144A), and M1 and M1x are also TC5 tie-back modules. Check whether the RD must be resubmitted too."
 ],
 [
 "56,58,60,62",
 "ST14 roof sketch",
 "KCL asked on 30 Dec for Kimly to confirm its preliminary ST14 roof sketch for Blk 56 to 62, answer the highlighted questions and mark the lower and upper roof levels."
+],
+[
+"62",
+"Superseded B8S & C3Px",
+"On 31 Dec SLKS sent an updated B8S DD and RD (level 2 opening added) and an updated C3Px DD (new pipe sizes) to supersede earlier sets, but B8S (SHP-0133) and C3Px (SHP-0142) are already with KCL. Check whether revised sets must go to KCL."
+],
+[
+"58,62",
+"Staircase flight approval",
+"KCL's approval with comments of SHP-0126 (SS-01 Blk 58, SS-03 Blk 62) is subject to architect approval because of discrepancies it highlighted; KCL asked Kimly to check with the architect and regularize by RFI."
+],
+[
+"60",
+"Storey 1 A1Sx",
+"SLKS sent the A1Sx level 1 DD and RD for Blk 60 on 31 Dec. It does not match a Blk 60 unit on the tracker by name. Decide which Storey 1 cell it belongs to."
+],
+[
+"50,52,54,56,58,60,62",
+"PHS plank blocks",
+"SHP-0061B (PHS plank rebar drawings, lower roof, 31 Dec) does not name the blocks in the email. Check which blocks it covers."
+],
+[
+"60,62",
+"ST10 BCA approval",
+"KCL said on 31 Dec that ST10 (Blk 60, 62 L1 transfer plate & partial E-deck) is still subject to BCA approval after BCA's written direction of 23 Dec. Watch for the approval."
 ]
 ]
 }
