@@ -1,8 +1,8 @@
 {
-"asAt": "2026-12-31",
-"lastEmail": "31 Dec 2026 18:36",
+"asAt": "2027-01-01",
+"lastEmail": "1 Jan 2027 19:15",
 "trackerDate": "18 Dec 2026",
-"headline": "On 31 Dec KCL approved with comments the precast staircase flights (SHP-0126, Blk 58 & 62, subject to architect approval) and the staircase-shelter precast door panels (SHP-0130, Blk 58 to 62), Kimly resubmitted the Blk 60 B8S and B8Sx DD, and SLKS sent updated Blk 62 B8S and C3Px drawings that supersede sets already with KCL; there are still no KCL replies on PPVC unit drawings.",
+"headline": "No new PPVC, precast or roof drawing emails came in on 1 Jan (public holiday); the only addition is Kimly's internal Blk 62 typical storey CBP Rev 0 of 30 Dec, found on a re-check, and KCL has still not replied on the Blk 58, 60 and 62 PPVC unit drawings.",
 "blocks": [
 {
 "id": "50",
@@ -567,7 +567,7 @@
 "s": "ns"
 }
 ],
-"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet; on 31 Dec SLKS sent an updated B8S DD/RD and C3Px DD to supersede sets already submitted. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec."
+"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet; on 31 Dec SLKS sent an updated B8S DD/RD and C3Px DD to supersede sets already submitted. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec, and Kimly drafted the typical storey CBP (Rev 0) on 30 Dec."
 }
 ],
 "marks": [
@@ -2065,6 +2065,14 @@
 "slks",
 "",
 "SLKS sent an updated B8S DD and RD with an added level 2 opening (M&E comment), to supersede the earlier set; SHP-0133 is already with KCL."
+],
+[
+"62",
+"",
+"12-30 14:06",
+"info",
+"",
+"Kimly's drafting team issued the Blk 62 typical storey CBP plans and sections (Rev 0) for internal checking; not yet submitted to KCL."
 ]
 ],
 "verify": [
