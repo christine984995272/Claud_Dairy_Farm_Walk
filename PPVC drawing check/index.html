@@ -197,7 +197,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const has=(list,v)=>list.split(',').includes(v);
 const mk=(b,c)=>M.find(m=>m.b===b&&m.c===c);
 const now=(r,i)=>Array.isArray(r.s)?r.s[i]:r.s;
-const fd=d=>{const [md,t]=d.split(' ');return `${+md.split('-')[1]} Dec${t?' '+t:''}`};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fd=d=>{const [md,t]=d.split(' '),[m,a]=md.split('-');return `${+a} ${MON[m-1]}${t?' '+t:''}`};
+// Entry dates carry no year: the log starts in Dec 2026, so month 12 is 2026 and months 01-11 are 2027.
+const ord=d=>(d.startsWith('12-')?'2026-':'2027-')+d;
 const key=e=>[e[0],e[2],e[4],e[5].slice(0,28)].join('|');
 const bl=s=>'Blk '+s.split(',').join(', ');
 const pc=a=>`P${a[0]}\u00b7C${a[1]}`;
@@ -236,7 +239,7 @@ function item(e,showB){
   const k=key(e),on=done.has(k);
   return `<li class="it${on?' dn':''}"><label class="tk"><input type="checkbox" data-k="${esc(k)}"${on?' checked':''}><span class="sr">Mark as checked</span></label><div><div class="meta"><time>${fd(e[2])}</time>${showB?`<span class="bk">${esc(bl(e[0]))}</span>`:''}<span class="tg ${e[3]}">${T[e[3]]}</span>${e[4]?`<span class="rf">${esc(e[4])}</span>`:''}</div><p>${esc(e[5])}</p></div></li>`;
 }
-const newest=(a,z)=>a[2]<z[2]?1:a[2]>z[2]?-1:0;
+const newest=(a,z)=>{const x=ord(a[2]),y=ord(z[2]);return x<y?1:x>y?-1:0};
 
 function figs(){
   const ch=M.filter(m=>m.k==='chg').length,w=M.filter(m=>m.k==='watch').length;
@@ -369,7 +372,7 @@ const boot=d=>{if(d&&typeof d==='object')Object.assign(st,d);$('q').value=st.q||
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   D=d;B=d.blocks;M=d.marks;E=d.entries;V=d.verify;
   $('lede').innerHTML=`Project emails from 8 Dec to ${esc(d.lastEmail)}, checked against the DD + RD shop drawing control (tracker as at ${esc(d.trackerDate)}). <strong>${esc(d.headline)}</strong>`;
-  $('logh').textContent=`Every drawing email, 8 Dec to ${fd(d.entries.map(e=>e[2]).sort().pop()).replace(/ \d\d:\d\d$/,'')}`;
+  $('logh').textContent=`Every drawing email, 8 Dec to ${fd(d.entries.slice().sort(newest)[0][2]).replace(/ \d\d:\d\d$/,'')}`;
   figs();
   if(H&&H.snapshot)H.snapshot(()=>st);
   if(H&&H.ready)H.ready(boot);else boot(H&&H.data?H.data:{});
