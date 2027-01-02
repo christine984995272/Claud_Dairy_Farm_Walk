@@ -1,4 +1,4 @@
-{"asAt":"2027-01-01","items":[
+{"asAt":"2027-01-02","items":[
 {"kind":"ARC","ref":"ARC-SHP-0001A","title":"Basement floor levels","blocks":"Basement","status":"awc","submitted":"2026-04-29","approved":"2026-06-08","hist":[{"v":"0","s":"2026-03-05","r":"2026-03-23","t":"rr"},{"v":"A","s":"2026-04-29","r":"2026-06-08","t":"awc"}]},
 {"kind":"ARC","ref":"ARC-SHP-0002D","title":"Unit C9S-M wall setting-out (mock-up)","status":"awc","submitted":"2026-06-25","approved":"2026-06-26","hist":[{"v":"0","s":"2026-03-30","r":"2026-04-02","t":"rr"},{"v":"A","s":"2026-04-15","r":"2026-04-20","t":"rr"},{"v":"B","s":"2026-05-07","r":"2026-05-15","t":"rr"},{"v":"C","s":"2026-05-29","r":"2026-06-05","t":"rr"},{"v":"D","s":"2026-06-25","r":"2026-06-26","t":"awc"}],"blocks":""},
 {"kind":"ARC","ref":"ARC-SHP-0003B","title":"Staircase ST-10","status":"awc","submitted":"2026-07-01","approved":"2026-07-15","hist":[{"v":"0","s":"2026-04-10","r":"2026-04-22","t":"rr"},{"v":"A","s":"2026-05-07","r":"2026-05-13","t":"rr"},{"v":"B","s":"2026-07-01","r":"2026-07-15","t":"awc"}],"blocks":""},
