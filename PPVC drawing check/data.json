@@ -1,8 +1,8 @@
 {
-"asAt": "2027-01-01",
-"lastEmail": "1 Jan 2027 19:15",
+"asAt": "2027-01-02",
+"lastEmail": "2 Jan 2027 19:15",
 "trackerDate": "18 Dec 2026",
-"headline": "No new PPVC, precast or roof drawing emails came in on 1 Jan (public holiday); the only addition is Kimly's internal Blk 62 typical storey CBP Rev 0 of 30 Dec, found on a re-check, and KCL has still not replied on the Blk 58, 60 and 62 PPVC unit drawings.",
+"headline": "SLKS sent the formal Blk 50 lower-roof 3D precast module DD and RD on 1 Jan and a revised Blk 62 B8Sx DD and RD on 2 Jan, neither yet with KCL; no consultant replies came in, and KCL has still not replied on the Blk 58, 60 and 62 PPVC unit drawings.",
 "blocks": [
 {
 "id": "50",
@@ -42,7 +42,7 @@
 "s": "p"
 }
 ],
-"sum": "Roof 2D parapet wall (SHP-0128) approved with comments on 21 Dec, and KCL sent the ST12 roof construction drawings on 30 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T; Kimly answered P&T's comments on 28 Dec."
+"sum": "SLKS sent the formal Roof 3D lower-roof precast module DD and RD on 1 Jan, not yet with KCL; Roof 2D parapet wall (SHP-0128) is approved with comments and KCL sent the ST12 roof construction drawings on 30 Dec. The LR & UR CBP came back revise and resubmit from KCL and P&T; Kimly answered P&T's comments on 28 Dec."
 },
 {
 "id": "52",
@@ -567,7 +567,7 @@
 "s": "ns"
 }
 ],
-"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet; on 31 Dec SLKS sent an updated B8S DD/RD and C3Px DD to supersede sets already submitted. The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec, and Kimly drafted the typical storey CBP (Rev 0) on 30 Dec."
+"sum": "All eight typical units are with KCL (six since 18 Dec, C2 and C3Px since 28 Dec), no reply yet; SLKS has since sent updated sets to supersede B8S and C3Px (31 Dec) and B8Sx (2 Jan). The first Storey 1 drawings, A1S DD + RD (SHP-0147 / 0147A), went to KCL on 29 Dec, and Kimly drafted the typical storey CBP (Rev 0) on 30 Dec."
 }
 ],
 "marks": [
@@ -577,6 +577,13 @@
 "k": "chg",
 "to": "d",
 "n": "Parapet wall SHP-0128 approved with comments by KCL on 21 Dec. BCA approved the ST12 roof on 23 Dec."
+},
+{
+"b": "50",
+"c": "r3",
+"k": "watch",
+"t": "With SLKS/Kimly",
+"n": "SLKS sent its formal lower-roof 3D precast module DD and RD on 1 Jan. Not yet submitted to KCL."
 },
 {
 "b": "52",
@@ -812,7 +819,7 @@
 "c": "typ:3",
 "k": "chg",
 "to": "p",
-"n": "SHP-0134 / 0134A submitted on 18 Dec, named \"B8Sx\". No KCL reply yet."
+"n": "SHP-0134 / 0134A submitted on 18 Dec, named \"B8Sx\". No KCL reply yet. On 2 Jan SLKS sent a revised DD and RD (M&E opening matched to Blk 58) to supersede the earlier set; not yet sent to KCL."
 },
 {
 "b": "62",
@@ -2073,6 +2080,22 @@
 "info",
 "",
 "Kimly's drafting team issued the Blk 62 typical storey CBP plans and sections (Rev 0) for internal checking; not yet submitted to KCL."
+],
+[
+"50",
+"r3",
+"01-01 21:00",
+"slks",
+"",
+"On 1 Jan SLKS sent its formal Blk 50 lower-roof 3D precast module DD and RD. Not yet with KCL."
+],
+[
+"62",
+"typ:3",
+"01-02 14:50",
+"slks",
+"",
+"On 2 Jan SLKS sent a revised B8Sx DD and RD for Blk 62, matching the M&E opening update made for Blk 58, to supersede the earlier set; SHP-0134 is already with KCL."
 ]
 ],
 "verify": [
@@ -2143,8 +2166,8 @@
 ],
 [
 "62",
-"Superseded B8S & C3Px",
-"On 31 Dec SLKS sent an updated B8S DD and RD (level 2 opening added) and an updated C3Px DD (new pipe sizes) to supersede earlier sets, but B8S (SHP-0133) and C3Px (SHP-0142) are already with KCL. Check whether revised sets must go to KCL."
+"Superseded B8S, B8Sx & C3Px",
+"On 31 Dec SLKS sent an updated B8S DD and RD (level 2 opening added) and an updated C3Px DD (new pipe sizes), and on 2 Jan a revised B8Sx DD and RD (M&E opening matched to Blk 58), to supersede earlier sets, but B8S (SHP-0133), B8Sx (SHP-0134) and C3Px (SHP-0142) are already with KCL. Check whether revised sets must go to KCL."
 ],
 [
 "58,62",
